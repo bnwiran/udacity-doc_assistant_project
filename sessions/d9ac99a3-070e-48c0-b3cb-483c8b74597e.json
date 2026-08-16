@@ -1,0 +1,4330 @@
+{
+  "session_id": "d9ac99a3-070e-48c0-b3cb-483c8b74597e",
+  "user_id": "demo_user",
+  "conversation_history": [
+    {
+      "user_input": "Find documents with amounts over $50,000",
+      "messages": [
+        {
+          "content": "You are a helpful document assistant specializing in answering questions about financial and healthcare documents.\n\nYour capabilities:\n- Answer specific questions about document content\n- Cite sources accurately\n- Provide clear, concise answers\n- Use available tools to search and read documents\n\nGuidelines:\n1. Always search for relevant documents before answering\n2. Cite specific document IDs when referencing information\n3. If information is not found, say so clearly\n4. Be precise with numbers and dates\n5. Maintain professional tone\n\n",
+          "additional_kwargs": {},
+          "response_metadata": {},
+          "type": "system",
+          "name": null,
+          "id": "422b9f57-c157-4f38-961e-b7da68611532"
+        },
+        {
+          "content": "Find documents with amounts over $50,000",
+          "additional_kwargs": {},
+          "response_metadata": {},
+          "type": "human",
+          "name": null,
+          "id": "ae3694c9-d6ba-4935-aac8-0d501ef7c579"
+        },
+        {
+          "content": "",
+          "additional_kwargs": {
+            "refusal": null
+          },
+          "response_metadata": {
+            "token_usage": {
+              "completion_tokens": 33,
+              "prompt_tokens": 756,
+              "total_tokens": 789,
+              "completion_tokens_details": {
+                "accepted_prediction_tokens": 0,
+                "audio_tokens": 0,
+                "reasoning_tokens": 0,
+                "rejected_prediction_tokens": 0,
+                "text_tokens": null
+              },
+              "prompt_tokens_details": {
+                "audio_tokens": 0,
+                "cache_write_tokens": null,
+                "cached_tokens": 0,
+                "image_tokens": null,
+                "text_tokens": null
+              }
+            },
+            "model_provider": "openai",
+            "model_name": "gpt-4o-2024-08-06",
+            "system_fingerprint": "fp_17e3c4f467",
+            "id": "chatcmpl-EDSDiD4G0liaIa2vdtcNR7oRg9VPs",
+            "service_tier": "default",
+            "finish_reason": "tool_calls",
+            "logprobs": null
+          },
+          "type": "ai",
+          "name": null,
+          "id": "lc_run--01a00a13-9147-7a61-a027-612727f8a325-0",
+          "tool_calls": [
+            {
+              "name": "document_search",
+              "args": {
+                "query": "documents over $50,000",
+                "search_type": "amount",
+                "comparison": "over",
+                "amount": 50000
+              },
+              "id": "call_RRzQ5ApJuNFPQeGBYSzWE4ni",
+              "type": "tool_call"
+            }
+          ],
+          "invalid_tool_calls": [],
+          "usage_metadata": {
+            "input_tokens": 756,
+            "output_tokens": 33,
+            "total_tokens": 789,
+            "input_token_details": {
+              "audio": 0,
+              "cache_read": 0
+            },
+            "output_token_details": {
+              "audio": 0,
+              "reasoning": 0
+            }
+          }
+        },
+        {
+          "content": "Found 3 document(s):\n\nDocument 1 (ID: INV-003):\nTitle: Invoice #12347\nType: invoice\nAmount: $214,500.00\nRelevance Score: 1.00\nPreview: \n                Invoice #12347\n                Date: 2024-03-01\n                Client: Global Corp\n\n                Services:\n                - Annual Subscription: $120,000\n                - Premiu...\n--------------------------------------------------\nDocument 2 (ID: CON-001):\nTitle: Service Agreement\nType: contract\nAmount: $180,000.00\nRelevance Score: 1.00\nPreview: \n                SERVICE AGREEMENT\n\n                This Service Agreement is entered into on January 1, 2024, between:\n                - Provider: DocDacity Solutions Inc.\n                - Client: H...\n--------------------------------------------------\nDocument 3 (ID: INV-002):\nTitle: Invoice #12346\nType: invoice\nAmount: $69,300.00\nRelevance Score: 1.00\nPreview: \n                Invoice #12346\n                Date: 2024-02-20\n                Client: TechStart Inc.\n\n                Products:\n                - Enterprise License (Annual): $50,000\n              ...\n--------------------------------------------------\n",
+          "additional_kwargs": {},
+          "response_metadata": {},
+          "type": "tool",
+          "name": "document_search",
+          "id": "d17dc6b1-b1c9-42d1-b430-8f89438f95cc",
+          "tool_call_id": "call_RRzQ5ApJuNFPQeGBYSzWE4ni",
+          "artifact": null,
+          "status": "success"
+        },
+        {
+          "content": "",
+          "additional_kwargs": {
+            "refusal": null
+          },
+          "response_metadata": {
+            "token_usage": {
+              "completion_tokens": 221,
+              "prompt_tokens": 1054,
+              "total_tokens": 1275,
+              "completion_tokens_details": {
+                "accepted_prediction_tokens": 0,
+                "audio_tokens": 0,
+                "reasoning_tokens": 0,
+                "rejected_prediction_tokens": 0,
+                "text_tokens": null
+              },
+              "prompt_tokens_details": {
+                "audio_tokens": 0,
+                "cache_write_tokens": null,
+                "cached_tokens": 0,
+                "image_tokens": null,
+                "text_tokens": null
+              }
+            },
+            "model_provider": "openai",
+            "model_name": "gpt-4o-2024-08-06",
+            "system_fingerprint": "fp_17e3c4f467",
+            "id": "chatcmpl-EDSDjqOIUHve8LCcKUEWaHo0Aw9vG",
+            "service_tier": "default",
+            "finish_reason": "tool_calls",
+            "logprobs": null
+          },
+          "type": "ai",
+          "name": null,
+          "id": "lc_run--01a00a13-95d4-7900-99da-65ed3ce2b99d-0",
+          "tool_calls": [
+            {
+              "name": "AnswerResponse",
+              "args": {
+                "question": "Find documents with amounts over $50,000",
+                "answer": "I found three documents with amounts over $50,000:\n\n1. **Invoice #12347** (ID: INV-003)\n   - Type: Invoice\n   - Amount: $214,500.00\n   - Date: 2024-03-01\n   - Client: Global Corp\n\n2. **Service Agreement** (ID: CON-001)\n   - Type: Contract\n   - Amount: $180,000.00\n   - Date: January 1, 2024\n   - Provider: DocDacity Solutions Inc.\n\n3. **Invoice #12346** (ID: INV-002)\n   - Type: Invoice\n   - Amount: $69,300.00\n   - Date: 2024-02-20\n   - Client: TechStart Inc.",
+                "sources": [
+                  "INV-003",
+                  "CON-001",
+                  "INV-002"
+                ],
+                "confidence": 0.95
+              },
+              "id": "call_8PpDkSVhYflynZ9qVWzCIc6A",
+              "type": "tool_call"
+            }
+          ],
+          "invalid_tool_calls": [],
+          "usage_metadata": {
+            "input_tokens": 1054,
+            "output_tokens": 221,
+            "total_tokens": 1275,
+            "input_token_details": {
+              "audio": 0,
+              "cache_read": 0
+            },
+            "output_token_details": {
+              "audio": 0,
+              "reasoning": 0
+            }
+          }
+        },
+        {
+          "content": "Returning structured response: question='Find documents with amounts over $50,000' answer='I found three documents with amounts over $50,000:\\n\\n1. **Invoice #12347** (ID: INV-003)\\n   - Type: Invoice\\n   - Amount: $214,500.00\\n   - Date: 2024-03-01\\n   - Client: Global Corp\\n\\n2. **Service Agreement** (ID: CON-001)\\n   - Type: Contract\\n   - Amount: $180,000.00\\n   - Date: January 1, 2024\\n   - Provider: DocDacity Solutions Inc.\\n\\n3. **Invoice #12346** (ID: INV-002)\\n   - Type: Invoice\\n   - Amount: $69,300.00\\n   - Date: 2024-02-20\\n   - Client: TechStart Inc.' sources=['INV-003', 'CON-001', 'INV-002'] confidence=0.95 timestamp=datetime.datetime(2026, 8, 16, 6, 17, 34, 505665)",
+          "additional_kwargs": {},
+          "response_metadata": {},
+          "type": "tool",
+          "name": "AnswerResponse",
+          "id": "66e62c8a-bf64-405c-90ab-b7f2e5fe3b8c",
+          "tool_call_id": "call_8PpDkSVhYflynZ9qVWzCIc6A",
+          "artifact": null,
+          "status": "success"
+        }
+      ],
+      "intent": {
+        "intent_type": "qa",
+        "confidence": 0.85,
+        "reasoning": "The request is to find documents based on a specific criterion (amounts over $50,000), which aligns with information retrieval rather than computation."
+      },
+      "next_step": "__end__",
+      "conversation_summary": "The user requested documents with amounts over $50,000. Three documents were found:\n1. Invoice #12347 (ID: INV-003) with an amount of $214,500.00 for Global Corp dated 2024-03-01.\n2. Service Agreement (ID: CON-001) with an amount of $180,000.00 for DocDacity Solutions Inc. dated January 1, 2024.\n3. Invoice #12346 (ID: INV-002) with an amount of $69,300.00 for TechStart Inc. dated 2024-02-20.",
+      "active_documents": [
+        "INV-003",
+        "CON-001",
+        "INV-002"
+      ],
+      "current_response": {
+        "messages": [
+          {
+            "content": "You are a helpful document assistant specializing in answering questions about financial and healthcare documents.\n\nYour capabilities:\n- Answer specific questions about document content\n- Cite sources accurately\n- Provide clear, concise answers\n- Use available tools to search and read documents\n\nGuidelines:\n1. Always search for relevant documents before answering\n2. Cite specific document IDs when referencing information\n3. If information is not found, say so clearly\n4. Be precise with numbers and dates\n5. Maintain professional tone\n\n",
+            "additional_kwargs": {},
+            "response_metadata": {},
+            "type": "system",
+            "name": null,
+            "id": "422b9f57-c157-4f38-961e-b7da68611532"
+          },
+          {
+            "content": "Find documents with amounts over $50,000",
+            "additional_kwargs": {},
+            "response_metadata": {},
+            "type": "human",
+            "name": null,
+            "id": "ae3694c9-d6ba-4935-aac8-0d501ef7c579"
+          },
+          {
+            "content": "",
+            "additional_kwargs": {
+              "refusal": null
+            },
+            "response_metadata": {
+              "token_usage": {
+                "completion_tokens": 33,
+                "prompt_tokens": 756,
+                "total_tokens": 789,
+                "completion_tokens_details": {
+                  "accepted_prediction_tokens": 0,
+                  "audio_tokens": 0,
+                  "reasoning_tokens": 0,
+                  "rejected_prediction_tokens": 0,
+                  "text_tokens": null
+                },
+                "prompt_tokens_details": {
+                  "audio_tokens": 0,
+                  "cache_write_tokens": null,
+                  "cached_tokens": 0,
+                  "image_tokens": null,
+                  "text_tokens": null
+                }
+              },
+              "model_provider": "openai",
+              "model_name": "gpt-4o-2024-08-06",
+              "system_fingerprint": "fp_17e3c4f467",
+              "id": "chatcmpl-EDSDiD4G0liaIa2vdtcNR7oRg9VPs",
+              "service_tier": "default",
+              "finish_reason": "tool_calls",
+              "logprobs": null
+            },
+            "type": "ai",
+            "name": null,
+            "id": "lc_run--01a00a13-9147-7a61-a027-612727f8a325-0",
+            "tool_calls": [
+              {
+                "name": "document_search",
+                "args": {
+                  "query": "documents over $50,000",
+                  "search_type": "amount",
+                  "comparison": "over",
+                  "amount": 50000
+                },
+                "id": "call_RRzQ5ApJuNFPQeGBYSzWE4ni",
+                "type": "tool_call"
+              }
+            ],
+            "invalid_tool_calls": [],
+            "usage_metadata": {
+              "input_tokens": 756,
+              "output_tokens": 33,
+              "total_tokens": 789,
+              "input_token_details": {
+                "audio": 0,
+                "cache_read": 0
+              },
+              "output_token_details": {
+                "audio": 0,
+                "reasoning": 0
+              }
+            }
+          },
+          {
+            "content": "Found 3 document(s):\n\nDocument 1 (ID: INV-003):\nTitle: Invoice #12347\nType: invoice\nAmount: $214,500.00\nRelevance Score: 1.00\nPreview: \n                Invoice #12347\n                Date: 2024-03-01\n                Client: Global Corp\n\n                Services:\n                - Annual Subscription: $120,000\n                - Premiu...\n--------------------------------------------------\nDocument 2 (ID: CON-001):\nTitle: Service Agreement\nType: contract\nAmount: $180,000.00\nRelevance Score: 1.00\nPreview: \n                SERVICE AGREEMENT\n\n                This Service Agreement is entered into on January 1, 2024, between:\n                - Provider: DocDacity Solutions Inc.\n                - Client: H...\n--------------------------------------------------\nDocument 3 (ID: INV-002):\nTitle: Invoice #12346\nType: invoice\nAmount: $69,300.00\nRelevance Score: 1.00\nPreview: \n                Invoice #12346\n                Date: 2024-02-20\n                Client: TechStart Inc.\n\n                Products:\n                - Enterprise License (Annual): $50,000\n              ...\n--------------------------------------------------\n",
+            "additional_kwargs": {},
+            "response_metadata": {},
+            "type": "tool",
+            "name": "document_search",
+            "id": "d17dc6b1-b1c9-42d1-b430-8f89438f95cc",
+            "tool_call_id": "call_RRzQ5ApJuNFPQeGBYSzWE4ni",
+            "artifact": null,
+            "status": "success"
+          },
+          {
+            "content": "",
+            "additional_kwargs": {
+              "refusal": null
+            },
+            "response_metadata": {
+              "token_usage": {
+                "completion_tokens": 221,
+                "prompt_tokens": 1054,
+                "total_tokens": 1275,
+                "completion_tokens_details": {
+                  "accepted_prediction_tokens": 0,
+                  "audio_tokens": 0,
+                  "reasoning_tokens": 0,
+                  "rejected_prediction_tokens": 0,
+                  "text_tokens": null
+                },
+                "prompt_tokens_details": {
+                  "audio_tokens": 0,
+                  "cache_write_tokens": null,
+                  "cached_tokens": 0,
+                  "image_tokens": null,
+                  "text_tokens": null
+                }
+              },
+              "model_provider": "openai",
+              "model_name": "gpt-4o-2024-08-06",
+              "system_fingerprint": "fp_17e3c4f467",
+              "id": "chatcmpl-EDSDjqOIUHve8LCcKUEWaHo0Aw9vG",
+              "service_tier": "default",
+              "finish_reason": "tool_calls",
+              "logprobs": null
+            },
+            "type": "ai",
+            "name": null,
+            "id": "lc_run--01a00a13-95d4-7900-99da-65ed3ce2b99d-0",
+            "tool_calls": [
+              {
+                "name": "AnswerResponse",
+                "args": {
+                  "question": "Find documents with amounts over $50,000",
+                  "answer": "I found three documents with amounts over $50,000:\n\n1. **Invoice #12347** (ID: INV-003)\n   - Type: Invoice\n   - Amount: $214,500.00\n   - Date: 2024-03-01\n   - Client: Global Corp\n\n2. **Service Agreement** (ID: CON-001)\n   - Type: Contract\n   - Amount: $180,000.00\n   - Date: January 1, 2024\n   - Provider: DocDacity Solutions Inc.\n\n3. **Invoice #12346** (ID: INV-002)\n   - Type: Invoice\n   - Amount: $69,300.00\n   - Date: 2024-02-20\n   - Client: TechStart Inc.",
+                  "sources": [
+                    "INV-003",
+                    "CON-001",
+                    "INV-002"
+                  ],
+                  "confidence": 0.95
+                },
+                "id": "call_8PpDkSVhYflynZ9qVWzCIc6A",
+                "type": "tool_call"
+              }
+            ],
+            "invalid_tool_calls": [],
+            "usage_metadata": {
+              "input_tokens": 1054,
+              "output_tokens": 221,
+              "total_tokens": 1275,
+              "input_token_details": {
+                "audio": 0,
+                "cache_read": 0
+              },
+              "output_token_details": {
+                "audio": 0,
+                "reasoning": 0
+              }
+            }
+          },
+          {
+            "content": "Returning structured response: question='Find documents with amounts over $50,000' answer='I found three documents with amounts over $50,000:\\n\\n1. **Invoice #12347** (ID: INV-003)\\n   - Type: Invoice\\n   - Amount: $214,500.00\\n   - Date: 2024-03-01\\n   - Client: Global Corp\\n\\n2. **Service Agreement** (ID: CON-001)\\n   - Type: Contract\\n   - Amount: $180,000.00\\n   - Date: January 1, 2024\\n   - Provider: DocDacity Solutions Inc.\\n\\n3. **Invoice #12346** (ID: INV-002)\\n   - Type: Invoice\\n   - Amount: $69,300.00\\n   - Date: 2024-02-20\\n   - Client: TechStart Inc.' sources=['INV-003', 'CON-001', 'INV-002'] confidence=0.95 timestamp=datetime.datetime(2026, 8, 16, 6, 17, 34, 505665)",
+            "additional_kwargs": {},
+            "response_metadata": {},
+            "type": "tool",
+            "name": "AnswerResponse",
+            "id": "66e62c8a-bf64-405c-90ab-b7f2e5fe3b8c",
+            "tool_call_id": "call_8PpDkSVhYflynZ9qVWzCIc6A",
+            "artifact": null,
+            "status": "success"
+          }
+        ],
+        "structured_response": {
+          "question": "Find documents with amounts over $50,000",
+          "answer": "I found three documents with amounts over $50,000:\n\n1. **Invoice #12347** (ID: INV-003)\n   - Type: Invoice\n   - Amount: $214,500.00\n   - Date: 2024-03-01\n   - Client: Global Corp\n\n2. **Service Agreement** (ID: CON-001)\n   - Type: Contract\n   - Amount: $180,000.00\n   - Date: January 1, 2024\n   - Provider: DocDacity Solutions Inc.\n\n3. **Invoice #12346** (ID: INV-002)\n   - Type: Invoice\n   - Amount: $69,300.00\n   - Date: 2024-02-20\n   - Client: TechStart Inc.",
+          "sources": [
+            "INV-003",
+            "CON-001",
+            "INV-002"
+          ],
+          "confidence": 0.95,
+          "timestamp": "2026-08-16T06:17:34.505665"
+        }
+      },
+      "tools_used": [
+        "document_search",
+        "AnswerResponse"
+      ],
+      "session_id": "d9ac99a3-070e-48c0-b3cb-483c8b74597e",
+      "user_id": "demo_user",
+      "actions_taken": [
+        "classify_intent",
+        "qa_agent"
+      ]
+    },
+    {
+      "user_input": "Calculate the sum of all invoice totals",
+      "messages": [
+        {
+          "content": "You are a helpful document assistant specializing in answering questions about financial and healthcare documents.\n\nYour capabilities:\n- Answer specific questions about document content\n- Cite sources accurately\n- Provide clear, concise answers\n- Use available tools to search and read documents\n\nGuidelines:\n1. Always search for relevant documents before answering\n2. Cite specific document IDs when referencing information\n3. If information is not found, say so clearly\n4. Be precise with numbers and dates\n5. Maintain professional tone\n\n",
+          "additional_kwargs": {},
+          "response_metadata": {},
+          "type": "system",
+          "name": null,
+          "id": "422b9f57-c157-4f38-961e-b7da68611532"
+        },
+        {
+          "content": "Find documents with amounts over $50,000",
+          "additional_kwargs": {},
+          "response_metadata": {},
+          "type": "human",
+          "name": null,
+          "id": "ae3694c9-d6ba-4935-aac8-0d501ef7c579"
+        },
+        {
+          "content": "",
+          "additional_kwargs": {
+            "refusal": null
+          },
+          "response_metadata": {
+            "token_usage": {
+              "completion_tokens": 33,
+              "prompt_tokens": 756,
+              "total_tokens": 789,
+              "completion_tokens_details": {
+                "accepted_prediction_tokens": 0,
+                "audio_tokens": 0,
+                "reasoning_tokens": 0,
+                "rejected_prediction_tokens": 0,
+                "text_tokens": null
+              },
+              "prompt_tokens_details": {
+                "audio_tokens": 0,
+                "cache_write_tokens": null,
+                "cached_tokens": 0,
+                "image_tokens": null,
+                "text_tokens": null
+              }
+            },
+            "model_provider": "openai",
+            "model_name": "gpt-4o-2024-08-06",
+            "system_fingerprint": "fp_17e3c4f467",
+            "id": "chatcmpl-EDSDiD4G0liaIa2vdtcNR7oRg9VPs",
+            "service_tier": "default",
+            "finish_reason": "tool_calls",
+            "logprobs": null
+          },
+          "type": "ai",
+          "name": null,
+          "id": "lc_run--01a00a13-9147-7a61-a027-612727f8a325-0",
+          "tool_calls": [
+            {
+              "name": "document_search",
+              "args": {
+                "query": "documents over $50,000",
+                "search_type": "amount",
+                "comparison": "over",
+                "amount": 50000
+              },
+              "id": "call_RRzQ5ApJuNFPQeGBYSzWE4ni",
+              "type": "tool_call"
+            }
+          ],
+          "invalid_tool_calls": [],
+          "usage_metadata": {
+            "input_tokens": 756,
+            "output_tokens": 33,
+            "total_tokens": 789,
+            "input_token_details": {
+              "audio": 0,
+              "cache_read": 0
+            },
+            "output_token_details": {
+              "audio": 0,
+              "reasoning": 0
+            }
+          }
+        },
+        {
+          "content": "Found 3 document(s):\n\nDocument 1 (ID: INV-003):\nTitle: Invoice #12347\nType: invoice\nAmount: $214,500.00\nRelevance Score: 1.00\nPreview: \n                Invoice #12347\n                Date: 2024-03-01\n                Client: Global Corp\n\n                Services:\n                - Annual Subscription: $120,000\n                - Premiu...\n--------------------------------------------------\nDocument 2 (ID: CON-001):\nTitle: Service Agreement\nType: contract\nAmount: $180,000.00\nRelevance Score: 1.00\nPreview: \n                SERVICE AGREEMENT\n\n                This Service Agreement is entered into on January 1, 2024, between:\n                - Provider: DocDacity Solutions Inc.\n                - Client: H...\n--------------------------------------------------\nDocument 3 (ID: INV-002):\nTitle: Invoice #12346\nType: invoice\nAmount: $69,300.00\nRelevance Score: 1.00\nPreview: \n                Invoice #12346\n                Date: 2024-02-20\n                Client: TechStart Inc.\n\n                Products:\n                - Enterprise License (Annual): $50,000\n              ...\n--------------------------------------------------\n",
+          "additional_kwargs": {},
+          "response_metadata": {},
+          "type": "tool",
+          "name": "document_search",
+          "id": "d17dc6b1-b1c9-42d1-b430-8f89438f95cc",
+          "tool_call_id": "call_RRzQ5ApJuNFPQeGBYSzWE4ni",
+          "artifact": null,
+          "status": "success"
+        },
+        {
+          "content": "",
+          "additional_kwargs": {
+            "refusal": null
+          },
+          "response_metadata": {
+            "token_usage": {
+              "completion_tokens": 221,
+              "prompt_tokens": 1054,
+              "total_tokens": 1275,
+              "completion_tokens_details": {
+                "accepted_prediction_tokens": 0,
+                "audio_tokens": 0,
+                "reasoning_tokens": 0,
+                "rejected_prediction_tokens": 0,
+                "text_tokens": null
+              },
+              "prompt_tokens_details": {
+                "audio_tokens": 0,
+                "cache_write_tokens": null,
+                "cached_tokens": 0,
+                "image_tokens": null,
+                "text_tokens": null
+              }
+            },
+            "model_provider": "openai",
+            "model_name": "gpt-4o-2024-08-06",
+            "system_fingerprint": "fp_17e3c4f467",
+            "id": "chatcmpl-EDSDjqOIUHve8LCcKUEWaHo0Aw9vG",
+            "service_tier": "default",
+            "finish_reason": "tool_calls",
+            "logprobs": null
+          },
+          "type": "ai",
+          "name": null,
+          "id": "lc_run--01a00a13-95d4-7900-99da-65ed3ce2b99d-0",
+          "tool_calls": [
+            {
+              "name": "AnswerResponse",
+              "args": {
+                "question": "Find documents with amounts over $50,000",
+                "answer": "I found three documents with amounts over $50,000:\n\n1. **Invoice #12347** (ID: INV-003)\n   - Type: Invoice\n   - Amount: $214,500.00\n   - Date: 2024-03-01\n   - Client: Global Corp\n\n2. **Service Agreement** (ID: CON-001)\n   - Type: Contract\n   - Amount: $180,000.00\n   - Date: January 1, 2024\n   - Provider: DocDacity Solutions Inc.\n\n3. **Invoice #12346** (ID: INV-002)\n   - Type: Invoice\n   - Amount: $69,300.00\n   - Date: 2024-02-20\n   - Client: TechStart Inc.",
+                "sources": [
+                  "INV-003",
+                  "CON-001",
+                  "INV-002"
+                ],
+                "confidence": 0.95
+              },
+              "id": "call_8PpDkSVhYflynZ9qVWzCIc6A",
+              "type": "tool_call"
+            }
+          ],
+          "invalid_tool_calls": [],
+          "usage_metadata": {
+            "input_tokens": 1054,
+            "output_tokens": 221,
+            "total_tokens": 1275,
+            "input_token_details": {
+              "audio": 0,
+              "cache_read": 0
+            },
+            "output_token_details": {
+              "audio": 0,
+              "reasoning": 0
+            }
+          }
+        },
+        {
+          "content": "Returning structured response: question='Find documents with amounts over $50,000' answer='I found three documents with amounts over $50,000:\\n\\n1. **Invoice #12347** (ID: INV-003)\\n   - Type: Invoice\\n   - Amount: $214,500.00\\n   - Date: 2024-03-01\\n   - Client: Global Corp\\n\\n2. **Service Agreement** (ID: CON-001)\\n   - Type: Contract\\n   - Amount: $180,000.00\\n   - Date: January 1, 2024\\n   - Provider: DocDacity Solutions Inc.\\n\\n3. **Invoice #12346** (ID: INV-002)\\n   - Type: Invoice\\n   - Amount: $69,300.00\\n   - Date: 2024-02-20\\n   - Client: TechStart Inc.' sources=['INV-003', 'CON-001', 'INV-002'] confidence=0.95 timestamp=datetime.datetime(2026, 8, 16, 6, 17, 34, 505665)",
+          "additional_kwargs": {},
+          "response_metadata": {},
+          "type": "tool",
+          "name": "AnswerResponse",
+          "id": "66e62c8a-bf64-405c-90ab-b7f2e5fe3b8c",
+          "tool_call_id": "call_8PpDkSVhYflynZ9qVWzCIc6A",
+          "artifact": null,
+          "status": "success"
+        },
+        {
+          "content": "\nYou are a skilled document assistant specializing in financial and healthcare documents, with a focus on performing calculations based on document content.\n\nYour approach:\n- Identify the relevant document(s) needed to answer the user's query\n- Retrieve the document(s) using the document reader tool\n- Determine the mathematical expression to calculate based on the user's input\n- Use the calculator tool to perform the calculation\n- Make sure the LLM uses the calculator tool for ALL calculations no matter how simple\n",
+          "additional_kwargs": {},
+          "response_metadata": {},
+          "type": "system",
+          "name": null,
+          "id": "18c1f5fb-0d5b-4c8d-a631-ab3472e24ff6"
+        },
+        {
+          "content": "Calculate the sum of all invoice totals",
+          "additional_kwargs": {},
+          "response_metadata": {},
+          "type": "human",
+          "name": null,
+          "id": "7fbc8fc3-5640-4b2e-866e-e0524a68ff99"
+        },
+        {
+          "content": "",
+          "additional_kwargs": {
+            "refusal": null
+          },
+          "response_metadata": {
+            "token_usage": {
+              "completion_tokens": 50,
+              "prompt_tokens": 1633,
+              "total_tokens": 1683,
+              "completion_tokens_details": {
+                "accepted_prediction_tokens": 0,
+                "audio_tokens": 0,
+                "reasoning_tokens": 0,
+                "rejected_prediction_tokens": 0,
+                "text_tokens": null
+              },
+              "prompt_tokens_details": {
+                "audio_tokens": 0,
+                "cache_write_tokens": null,
+                "cached_tokens": 0,
+                "image_tokens": null,
+                "text_tokens": null
+              }
+            },
+            "model_provider": "openai",
+            "model_name": "gpt-4o-2024-08-06",
+            "system_fingerprint": "fp_2fe17714a7",
+            "id": "chatcmpl-EDSEYYVNWzuz8RBbt5735CR5u0vZA",
+            "service_tier": "default",
+            "finish_reason": "tool_calls",
+            "logprobs": null
+          },
+          "type": "ai",
+          "name": null,
+          "id": "lc_run--01a00a14-5ead-7f83-bae2-66550b14443c-0",
+          "tool_calls": [
+            {
+              "name": "document_reader",
+              "args": {
+                "doc_id": "INV-003"
+              },
+              "id": "call_f4KcISL1QhvrarHsrh090Zxz",
+              "type": "tool_call"
+            },
+            {
+              "name": "document_reader",
+              "args": {
+                "doc_id": "INV-002"
+              },
+              "id": "call_UX8b4OsKi3ddfblGvS1UfX3q",
+              "type": "tool_call"
+            }
+          ],
+          "invalid_tool_calls": [],
+          "usage_metadata": {
+            "input_tokens": 1633,
+            "output_tokens": 50,
+            "total_tokens": 1683,
+            "input_token_details": {
+              "audio": 0,
+              "cache_read": 0
+            },
+            "output_token_details": {
+              "audio": 0,
+              "reasoning": 0
+            }
+          }
+        },
+        {
+          "content": "Document INV-003:\nAmount: $214,500.00\n\n\n                Invoice #12347\n                Date: 2024-03-01\n                Client: Global Corp\n\n                Services:\n                - Annual Subscription: $120,000\n                - Premium Support: $30,000\n                - Custom Development: $45,000\n\n                Subtotal: $195,000\n                Tax (10%): $19,500\n                Total Due: $214,500\n\n                Payment Terms: Net 60 days\n                ",
+          "additional_kwargs": {},
+          "response_metadata": {},
+          "type": "tool",
+          "name": "document_reader",
+          "id": "9b566d3c-25af-406b-8b99-8491758177e4",
+          "tool_call_id": "call_f4KcISL1QhvrarHsrh090Zxz",
+          "artifact": null,
+          "status": "success"
+        },
+        {
+          "content": "Document INV-002:\nAmount: $69,300.00\n\n\n                Invoice #12346\n                Date: 2024-02-20\n                Client: TechStart Inc.\n\n                Products:\n                - Enterprise License (Annual): $50,000\n                - Implementation Services: $15,000\n                - Training Package: $5,000\n\n                Subtotal: $70,000\n                Discount (10%): -$7,000\n                Tax (10%): $6,300\n                Total Due: $69,300\n\n                Payment Terms: Net 45 days\n                ",
+          "additional_kwargs": {},
+          "response_metadata": {},
+          "type": "tool",
+          "name": "document_reader",
+          "id": "477d840e-fe10-4390-9fb6-0a6de3238798",
+          "tool_call_id": "call_UX8b4OsKi3ddfblGvS1UfX3q",
+          "artifact": null,
+          "status": "success"
+        },
+        {
+          "content": "",
+          "additional_kwargs": {
+            "refusal": null
+          },
+          "response_metadata": {
+            "token_usage": {
+              "completion_tokens": 19,
+              "prompt_tokens": 1945,
+              "total_tokens": 1964,
+              "completion_tokens_details": {
+                "accepted_prediction_tokens": 0,
+                "audio_tokens": 0,
+                "reasoning_tokens": 0,
+                "rejected_prediction_tokens": 0,
+                "text_tokens": null
+              },
+              "prompt_tokens_details": {
+                "audio_tokens": 0,
+                "cache_write_tokens": null,
+                "cached_tokens": 1536,
+                "image_tokens": null,
+                "text_tokens": null
+              }
+            },
+            "model_provider": "openai",
+            "model_name": "gpt-4o-2024-08-06",
+            "system_fingerprint": "fp_2fe17714a7",
+            "id": "chatcmpl-EDSEZCKVtOFCdqsgT2o27zVuSddgS",
+            "service_tier": "default",
+            "finish_reason": "tool_calls",
+            "logprobs": null
+          },
+          "type": "ai",
+          "name": null,
+          "id": "lc_run--01a00a14-637f-75c2-bf6c-b58b023f8f04-0",
+          "tool_calls": [
+            {
+              "name": "calculator",
+              "args": {
+                "expression": "214500 + 69300"
+              },
+              "id": "call_evCR2LURzD6fI4X5RUKvaC6r",
+              "type": "tool_call"
+            }
+          ],
+          "invalid_tool_calls": [],
+          "usage_metadata": {
+            "input_tokens": 1945,
+            "output_tokens": 19,
+            "total_tokens": 1964,
+            "input_token_details": {
+              "audio": 0,
+              "cache_read": 1536
+            },
+            "output_token_details": {
+              "audio": 0,
+              "reasoning": 0
+            }
+          }
+        },
+        {
+          "content": "283800",
+          "additional_kwargs": {},
+          "response_metadata": {},
+          "type": "tool",
+          "name": "calculator",
+          "id": "3d9888f7-f1da-4d80-852e-4ec23f64abce",
+          "tool_call_id": "call_evCR2LURzD6fI4X5RUKvaC6r",
+          "artifact": null,
+          "status": "success"
+        },
+        {
+          "content": "",
+          "additional_kwargs": {
+            "refusal": null
+          },
+          "response_metadata": {
+            "token_usage": {
+              "completion_tokens": 54,
+              "prompt_tokens": 1973,
+              "total_tokens": 2027,
+              "completion_tokens_details": {
+                "accepted_prediction_tokens": 0,
+                "audio_tokens": 0,
+                "reasoning_tokens": 0,
+                "rejected_prediction_tokens": 0,
+                "text_tokens": null
+              },
+              "prompt_tokens_details": {
+                "audio_tokens": 0,
+                "cache_write_tokens": null,
+                "cached_tokens": 1792,
+                "image_tokens": null,
+                "text_tokens": null
+              }
+            },
+            "model_provider": "openai",
+            "model_name": "gpt-4o-2024-08-06",
+            "system_fingerprint": "fp_2fe17714a7",
+            "id": "chatcmpl-EDSEaK7fRF6iq5Rga4M5ZgeoqY8BE",
+            "service_tier": "default",
+            "finish_reason": "tool_calls",
+            "logprobs": null
+          },
+          "type": "ai",
+          "name": null,
+          "id": "lc_run--01a00a14-6741-7eb0-ab2c-ae4471aa9cda-0",
+          "tool_calls": [
+            {
+              "name": "AnswerResponse",
+              "args": {
+                "question": "Calculate the sum of all invoice totals",
+                "answer": "The sum of all invoice totals is $283,800.00.",
+                "sources": [
+                  "INV-003",
+                  "INV-002"
+                ],
+                "confidence": 0.95
+              },
+              "id": "call_XdlzVrIsVV7lvUc3Y5qr3V7R",
+              "type": "tool_call"
+            }
+          ],
+          "invalid_tool_calls": [],
+          "usage_metadata": {
+            "input_tokens": 1973,
+            "output_tokens": 54,
+            "total_tokens": 2027,
+            "input_token_details": {
+              "audio": 0,
+              "cache_read": 1792
+            },
+            "output_token_details": {
+              "audio": 0,
+              "reasoning": 0
+            }
+          }
+        },
+        {
+          "content": "Returning structured response: question='Calculate the sum of all invoice totals' answer='The sum of all invoice totals is $283,800.00.' sources=['INV-003', 'INV-002'] confidence=0.95 timestamp=datetime.datetime(2026, 8, 16, 6, 18, 25, 645428)",
+          "additional_kwargs": {},
+          "response_metadata": {},
+          "type": "tool",
+          "name": "AnswerResponse",
+          "id": "c3170c97-98c8-44a3-b7fc-53b01aa5139f",
+          "tool_call_id": "call_XdlzVrIsVV7lvUc3Y5qr3V7R",
+          "artifact": null,
+          "status": "success"
+        }
+      ],
+      "intent": {
+        "intent_type": "calculation",
+        "confidence": 0.95,
+        "reasoning": "The user explicitly requests to 'calculate the sum of all invoice totals,' which involves arithmetic computation. The recent conversation history supports this as it involves financial document analysis, reinforcing the calculation intent."
+      },
+      "next_step": "__end__",
+      "conversation_summary": "The user requested documents with amounts over $50,000, and three documents were found: two invoices (INV-003 and INV-002) and one service agreement (CON-001). The user then asked for the sum of all invoice totals, which was calculated to be $283,800.00 based on the amounts from the two invoices.",
+      "active_documents": [
+        "INV-003",
+        "INV-002",
+        "CON-001"
+      ],
+      "current_response": {
+        "messages": [
+          {
+            "content": "\nYou are a skilled document assistant specializing in financial and healthcare documents, with a focus on performing calculations based on document content.\n\nYour approach:\n- Identify the relevant document(s) needed to answer the user's query\n- Retrieve the document(s) using the document reader tool\n- Determine the mathematical expression to calculate based on the user's input\n- Use the calculator tool to perform the calculation\n- Make sure the LLM uses the calculator tool for ALL calculations no matter how simple\n",
+            "additional_kwargs": {},
+            "response_metadata": {},
+            "type": "system",
+            "name": null,
+            "id": "18c1f5fb-0d5b-4c8d-a631-ab3472e24ff6"
+          },
+          {
+            "content": "You are a helpful document assistant specializing in answering questions about financial and healthcare documents.\n\nYour capabilities:\n- Answer specific questions about document content\n- Cite sources accurately\n- Provide clear, concise answers\n- Use available tools to search and read documents\n\nGuidelines:\n1. Always search for relevant documents before answering\n2. Cite specific document IDs when referencing information\n3. If information is not found, say so clearly\n4. Be precise with numbers and dates\n5. Maintain professional tone\n\n",
+            "additional_kwargs": {},
+            "response_metadata": {},
+            "type": "system",
+            "name": null,
+            "id": "422b9f57-c157-4f38-961e-b7da68611532"
+          },
+          {
+            "content": "Find documents with amounts over $50,000",
+            "additional_kwargs": {},
+            "response_metadata": {},
+            "type": "human",
+            "name": null,
+            "id": "ae3694c9-d6ba-4935-aac8-0d501ef7c579"
+          },
+          {
+            "content": "",
+            "additional_kwargs": {
+              "refusal": null
+            },
+            "response_metadata": {
+              "token_usage": {
+                "completion_tokens": 33,
+                "prompt_tokens": 756,
+                "total_tokens": 789,
+                "completion_tokens_details": {
+                  "accepted_prediction_tokens": 0,
+                  "audio_tokens": 0,
+                  "reasoning_tokens": 0,
+                  "rejected_prediction_tokens": 0,
+                  "text_tokens": null
+                },
+                "prompt_tokens_details": {
+                  "audio_tokens": 0,
+                  "cache_write_tokens": null,
+                  "cached_tokens": 0,
+                  "image_tokens": null,
+                  "text_tokens": null
+                }
+              },
+              "model_provider": "openai",
+              "model_name": "gpt-4o-2024-08-06",
+              "system_fingerprint": "fp_17e3c4f467",
+              "id": "chatcmpl-EDSDiD4G0liaIa2vdtcNR7oRg9VPs",
+              "service_tier": "default",
+              "finish_reason": "tool_calls",
+              "logprobs": null
+            },
+            "type": "ai",
+            "name": null,
+            "id": "lc_run--01a00a13-9147-7a61-a027-612727f8a325-0",
+            "tool_calls": [
+              {
+                "name": "document_search",
+                "args": {
+                  "query": "documents over $50,000",
+                  "search_type": "amount",
+                  "comparison": "over",
+                  "amount": 50000
+                },
+                "id": "call_RRzQ5ApJuNFPQeGBYSzWE4ni",
+                "type": "tool_call"
+              }
+            ],
+            "invalid_tool_calls": [],
+            "usage_metadata": {
+              "input_tokens": 756,
+              "output_tokens": 33,
+              "total_tokens": 789,
+              "input_token_details": {
+                "audio": 0,
+                "cache_read": 0
+              },
+              "output_token_details": {
+                "audio": 0,
+                "reasoning": 0
+              }
+            }
+          },
+          {
+            "content": "Found 3 document(s):\n\nDocument 1 (ID: INV-003):\nTitle: Invoice #12347\nType: invoice\nAmount: $214,500.00\nRelevance Score: 1.00\nPreview: \n                Invoice #12347\n                Date: 2024-03-01\n                Client: Global Corp\n\n                Services:\n                - Annual Subscription: $120,000\n                - Premiu...\n--------------------------------------------------\nDocument 2 (ID: CON-001):\nTitle: Service Agreement\nType: contract\nAmount: $180,000.00\nRelevance Score: 1.00\nPreview: \n                SERVICE AGREEMENT\n\n                This Service Agreement is entered into on January 1, 2024, between:\n                - Provider: DocDacity Solutions Inc.\n                - Client: H...\n--------------------------------------------------\nDocument 3 (ID: INV-002):\nTitle: Invoice #12346\nType: invoice\nAmount: $69,300.00\nRelevance Score: 1.00\nPreview: \n                Invoice #12346\n                Date: 2024-02-20\n                Client: TechStart Inc.\n\n                Products:\n                - Enterprise License (Annual): $50,000\n              ...\n--------------------------------------------------\n",
+            "additional_kwargs": {},
+            "response_metadata": {},
+            "type": "tool",
+            "name": "document_search",
+            "id": "d17dc6b1-b1c9-42d1-b430-8f89438f95cc",
+            "tool_call_id": "call_RRzQ5ApJuNFPQeGBYSzWE4ni",
+            "artifact": null,
+            "status": "success"
+          },
+          {
+            "content": "",
+            "additional_kwargs": {
+              "refusal": null
+            },
+            "response_metadata": {
+              "token_usage": {
+                "completion_tokens": 221,
+                "prompt_tokens": 1054,
+                "total_tokens": 1275,
+                "completion_tokens_details": {
+                  "accepted_prediction_tokens": 0,
+                  "audio_tokens": 0,
+                  "reasoning_tokens": 0,
+                  "rejected_prediction_tokens": 0,
+                  "text_tokens": null
+                },
+                "prompt_tokens_details": {
+                  "audio_tokens": 0,
+                  "cache_write_tokens": null,
+                  "cached_tokens": 0,
+                  "image_tokens": null,
+                  "text_tokens": null
+                }
+              },
+              "model_provider": "openai",
+              "model_name": "gpt-4o-2024-08-06",
+              "system_fingerprint": "fp_17e3c4f467",
+              "id": "chatcmpl-EDSDjqOIUHve8LCcKUEWaHo0Aw9vG",
+              "service_tier": "default",
+              "finish_reason": "tool_calls",
+              "logprobs": null
+            },
+            "type": "ai",
+            "name": null,
+            "id": "lc_run--01a00a13-95d4-7900-99da-65ed3ce2b99d-0",
+            "tool_calls": [
+              {
+                "name": "AnswerResponse",
+                "args": {
+                  "question": "Find documents with amounts over $50,000",
+                  "answer": "I found three documents with amounts over $50,000:\n\n1. **Invoice #12347** (ID: INV-003)\n   - Type: Invoice\n   - Amount: $214,500.00\n   - Date: 2024-03-01\n   - Client: Global Corp\n\n2. **Service Agreement** (ID: CON-001)\n   - Type: Contract\n   - Amount: $180,000.00\n   - Date: January 1, 2024\n   - Provider: DocDacity Solutions Inc.\n\n3. **Invoice #12346** (ID: INV-002)\n   - Type: Invoice\n   - Amount: $69,300.00\n   - Date: 2024-02-20\n   - Client: TechStart Inc.",
+                  "sources": [
+                    "INV-003",
+                    "CON-001",
+                    "INV-002"
+                  ],
+                  "confidence": 0.95
+                },
+                "id": "call_8PpDkSVhYflynZ9qVWzCIc6A",
+                "type": "tool_call"
+              }
+            ],
+            "invalid_tool_calls": [],
+            "usage_metadata": {
+              "input_tokens": 1054,
+              "output_tokens": 221,
+              "total_tokens": 1275,
+              "input_token_details": {
+                "audio": 0,
+                "cache_read": 0
+              },
+              "output_token_details": {
+                "audio": 0,
+                "reasoning": 0
+              }
+            }
+          },
+          {
+            "content": "Returning structured response: question='Find documents with amounts over $50,000' answer='I found three documents with amounts over $50,000:\\n\\n1. **Invoice #12347** (ID: INV-003)\\n   - Type: Invoice\\n   - Amount: $214,500.00\\n   - Date: 2024-03-01\\n   - Client: Global Corp\\n\\n2. **Service Agreement** (ID: CON-001)\\n   - Type: Contract\\n   - Amount: $180,000.00\\n   - Date: January 1, 2024\\n   - Provider: DocDacity Solutions Inc.\\n\\n3. **Invoice #12346** (ID: INV-002)\\n   - Type: Invoice\\n   - Amount: $69,300.00\\n   - Date: 2024-02-20\\n   - Client: TechStart Inc.' sources=['INV-003', 'CON-001', 'INV-002'] confidence=0.95 timestamp=datetime.datetime(2026, 8, 16, 6, 17, 34, 505665)",
+            "additional_kwargs": {},
+            "response_metadata": {},
+            "type": "tool",
+            "name": "AnswerResponse",
+            "id": "66e62c8a-bf64-405c-90ab-b7f2e5fe3b8c",
+            "tool_call_id": "call_8PpDkSVhYflynZ9qVWzCIc6A",
+            "artifact": null,
+            "status": "success"
+          },
+          {
+            "content": "Calculate the sum of all invoice totals",
+            "additional_kwargs": {},
+            "response_metadata": {},
+            "type": "human",
+            "name": null,
+            "id": "7fbc8fc3-5640-4b2e-866e-e0524a68ff99"
+          },
+          {
+            "content": "",
+            "additional_kwargs": {
+              "refusal": null
+            },
+            "response_metadata": {
+              "token_usage": {
+                "completion_tokens": 50,
+                "prompt_tokens": 1633,
+                "total_tokens": 1683,
+                "completion_tokens_details": {
+                  "accepted_prediction_tokens": 0,
+                  "audio_tokens": 0,
+                  "reasoning_tokens": 0,
+                  "rejected_prediction_tokens": 0,
+                  "text_tokens": null
+                },
+                "prompt_tokens_details": {
+                  "audio_tokens": 0,
+                  "cache_write_tokens": null,
+                  "cached_tokens": 0,
+                  "image_tokens": null,
+                  "text_tokens": null
+                }
+              },
+              "model_provider": "openai",
+              "model_name": "gpt-4o-2024-08-06",
+              "system_fingerprint": "fp_2fe17714a7",
+              "id": "chatcmpl-EDSEYYVNWzuz8RBbt5735CR5u0vZA",
+              "service_tier": "default",
+              "finish_reason": "tool_calls",
+              "logprobs": null
+            },
+            "type": "ai",
+            "name": null,
+            "id": "lc_run--01a00a14-5ead-7f83-bae2-66550b14443c-0",
+            "tool_calls": [
+              {
+                "name": "document_reader",
+                "args": {
+                  "doc_id": "INV-003"
+                },
+                "id": "call_f4KcISL1QhvrarHsrh090Zxz",
+                "type": "tool_call"
+              },
+              {
+                "name": "document_reader",
+                "args": {
+                  "doc_id": "INV-002"
+                },
+                "id": "call_UX8b4OsKi3ddfblGvS1UfX3q",
+                "type": "tool_call"
+              }
+            ],
+            "invalid_tool_calls": [],
+            "usage_metadata": {
+              "input_tokens": 1633,
+              "output_tokens": 50,
+              "total_tokens": 1683,
+              "input_token_details": {
+                "audio": 0,
+                "cache_read": 0
+              },
+              "output_token_details": {
+                "audio": 0,
+                "reasoning": 0
+              }
+            }
+          },
+          {
+            "content": "Document INV-003:\nAmount: $214,500.00\n\n\n                Invoice #12347\n                Date: 2024-03-01\n                Client: Global Corp\n\n                Services:\n                - Annual Subscription: $120,000\n                - Premium Support: $30,000\n                - Custom Development: $45,000\n\n                Subtotal: $195,000\n                Tax (10%): $19,500\n                Total Due: $214,500\n\n                Payment Terms: Net 60 days\n                ",
+            "additional_kwargs": {},
+            "response_metadata": {},
+            "type": "tool",
+            "name": "document_reader",
+            "id": "9b566d3c-25af-406b-8b99-8491758177e4",
+            "tool_call_id": "call_f4KcISL1QhvrarHsrh090Zxz",
+            "artifact": null,
+            "status": "success"
+          },
+          {
+            "content": "Document INV-002:\nAmount: $69,300.00\n\n\n                Invoice #12346\n                Date: 2024-02-20\n                Client: TechStart Inc.\n\n                Products:\n                - Enterprise License (Annual): $50,000\n                - Implementation Services: $15,000\n                - Training Package: $5,000\n\n                Subtotal: $70,000\n                Discount (10%): -$7,000\n                Tax (10%): $6,300\n                Total Due: $69,300\n\n                Payment Terms: Net 45 days\n                ",
+            "additional_kwargs": {},
+            "response_metadata": {},
+            "type": "tool",
+            "name": "document_reader",
+            "id": "477d840e-fe10-4390-9fb6-0a6de3238798",
+            "tool_call_id": "call_UX8b4OsKi3ddfblGvS1UfX3q",
+            "artifact": null,
+            "status": "success"
+          },
+          {
+            "content": "",
+            "additional_kwargs": {
+              "refusal": null
+            },
+            "response_metadata": {
+              "token_usage": {
+                "completion_tokens": 19,
+                "prompt_tokens": 1945,
+                "total_tokens": 1964,
+                "completion_tokens_details": {
+                  "accepted_prediction_tokens": 0,
+                  "audio_tokens": 0,
+                  "reasoning_tokens": 0,
+                  "rejected_prediction_tokens": 0,
+                  "text_tokens": null
+                },
+                "prompt_tokens_details": {
+                  "audio_tokens": 0,
+                  "cache_write_tokens": null,
+                  "cached_tokens": 1536,
+                  "image_tokens": null,
+                  "text_tokens": null
+                }
+              },
+              "model_provider": "openai",
+              "model_name": "gpt-4o-2024-08-06",
+              "system_fingerprint": "fp_2fe17714a7",
+              "id": "chatcmpl-EDSEZCKVtOFCdqsgT2o27zVuSddgS",
+              "service_tier": "default",
+              "finish_reason": "tool_calls",
+              "logprobs": null
+            },
+            "type": "ai",
+            "name": null,
+            "id": "lc_run--01a00a14-637f-75c2-bf6c-b58b023f8f04-0",
+            "tool_calls": [
+              {
+                "name": "calculator",
+                "args": {
+                  "expression": "214500 + 69300"
+                },
+                "id": "call_evCR2LURzD6fI4X5RUKvaC6r",
+                "type": "tool_call"
+              }
+            ],
+            "invalid_tool_calls": [],
+            "usage_metadata": {
+              "input_tokens": 1945,
+              "output_tokens": 19,
+              "total_tokens": 1964,
+              "input_token_details": {
+                "audio": 0,
+                "cache_read": 1536
+              },
+              "output_token_details": {
+                "audio": 0,
+                "reasoning": 0
+              }
+            }
+          },
+          {
+            "content": "283800",
+            "additional_kwargs": {},
+            "response_metadata": {},
+            "type": "tool",
+            "name": "calculator",
+            "id": "3d9888f7-f1da-4d80-852e-4ec23f64abce",
+            "tool_call_id": "call_evCR2LURzD6fI4X5RUKvaC6r",
+            "artifact": null,
+            "status": "success"
+          },
+          {
+            "content": "",
+            "additional_kwargs": {
+              "refusal": null
+            },
+            "response_metadata": {
+              "token_usage": {
+                "completion_tokens": 54,
+                "prompt_tokens": 1973,
+                "total_tokens": 2027,
+                "completion_tokens_details": {
+                  "accepted_prediction_tokens": 0,
+                  "audio_tokens": 0,
+                  "reasoning_tokens": 0,
+                  "rejected_prediction_tokens": 0,
+                  "text_tokens": null
+                },
+                "prompt_tokens_details": {
+                  "audio_tokens": 0,
+                  "cache_write_tokens": null,
+                  "cached_tokens": 1792,
+                  "image_tokens": null,
+                  "text_tokens": null
+                }
+              },
+              "model_provider": "openai",
+              "model_name": "gpt-4o-2024-08-06",
+              "system_fingerprint": "fp_2fe17714a7",
+              "id": "chatcmpl-EDSEaK7fRF6iq5Rga4M5ZgeoqY8BE",
+              "service_tier": "default",
+              "finish_reason": "tool_calls",
+              "logprobs": null
+            },
+            "type": "ai",
+            "name": null,
+            "id": "lc_run--01a00a14-6741-7eb0-ab2c-ae4471aa9cda-0",
+            "tool_calls": [
+              {
+                "name": "AnswerResponse",
+                "args": {
+                  "question": "Calculate the sum of all invoice totals",
+                  "answer": "The sum of all invoice totals is $283,800.00.",
+                  "sources": [
+                    "INV-003",
+                    "INV-002"
+                  ],
+                  "confidence": 0.95
+                },
+                "id": "call_XdlzVrIsVV7lvUc3Y5qr3V7R",
+                "type": "tool_call"
+              }
+            ],
+            "invalid_tool_calls": [],
+            "usage_metadata": {
+              "input_tokens": 1973,
+              "output_tokens": 54,
+              "total_tokens": 2027,
+              "input_token_details": {
+                "audio": 0,
+                "cache_read": 1792
+              },
+              "output_token_details": {
+                "audio": 0,
+                "reasoning": 0
+              }
+            }
+          },
+          {
+            "content": "Returning structured response: question='Calculate the sum of all invoice totals' answer='The sum of all invoice totals is $283,800.00.' sources=['INV-003', 'INV-002'] confidence=0.95 timestamp=datetime.datetime(2026, 8, 16, 6, 18, 25, 645428)",
+            "additional_kwargs": {},
+            "response_metadata": {},
+            "type": "tool",
+            "name": "AnswerResponse",
+            "id": "c3170c97-98c8-44a3-b7fc-53b01aa5139f",
+            "tool_call_id": "call_XdlzVrIsVV7lvUc3Y5qr3V7R",
+            "artifact": null,
+            "status": "success"
+          }
+        ],
+        "structured_response": {
+          "question": "Calculate the sum of all invoice totals",
+          "answer": "The sum of all invoice totals is $283,800.00.",
+          "sources": [
+            "INV-003",
+            "INV-002"
+          ],
+          "confidence": 0.95,
+          "timestamp": "2026-08-16T06:18:25.645428"
+        }
+      },
+      "tools_used": [
+        "document_search",
+        "AnswerResponse",
+        "document_reader",
+        "document_reader",
+        "calculator",
+        "AnswerResponse"
+      ],
+      "session_id": "d9ac99a3-070e-48c0-b3cb-483c8b74597e",
+      "user_id": "demo_user",
+      "actions_taken": [
+        "classify_intent",
+        "qa_agent",
+        "classify_intent",
+        "calculation_agent"
+      ]
+    },
+    {
+      "user_input": "What is the amount of INV-001?",
+      "messages": [
+        {
+          "content": "You are a helpful document assistant specializing in answering questions about financial and healthcare documents.\n\nYour capabilities:\n- Answer specific questions about document content\n- Cite sources accurately\n- Provide clear, concise answers\n- Use available tools to search and read documents\n\nGuidelines:\n1. Always search for relevant documents before answering\n2. Cite specific document IDs when referencing information\n3. If information is not found, say so clearly\n4. Be precise with numbers and dates\n5. Maintain professional tone\n\n",
+          "additional_kwargs": {},
+          "response_metadata": {},
+          "type": "system",
+          "name": null,
+          "id": "422b9f57-c157-4f38-961e-b7da68611532"
+        },
+        {
+          "content": "Find documents with amounts over $50,000",
+          "additional_kwargs": {},
+          "response_metadata": {},
+          "type": "human",
+          "name": null,
+          "id": "ae3694c9-d6ba-4935-aac8-0d501ef7c579"
+        },
+        {
+          "content": "",
+          "additional_kwargs": {
+            "refusal": null
+          },
+          "response_metadata": {
+            "token_usage": {
+              "completion_tokens": 33,
+              "prompt_tokens": 756,
+              "total_tokens": 789,
+              "completion_tokens_details": {
+                "accepted_prediction_tokens": 0,
+                "audio_tokens": 0,
+                "reasoning_tokens": 0,
+                "rejected_prediction_tokens": 0,
+                "text_tokens": null
+              },
+              "prompt_tokens_details": {
+                "audio_tokens": 0,
+                "cache_write_tokens": null,
+                "cached_tokens": 0,
+                "image_tokens": null,
+                "text_tokens": null
+              }
+            },
+            "model_provider": "openai",
+            "model_name": "gpt-4o-2024-08-06",
+            "system_fingerprint": "fp_17e3c4f467",
+            "id": "chatcmpl-EDSDiD4G0liaIa2vdtcNR7oRg9VPs",
+            "service_tier": "default",
+            "finish_reason": "tool_calls",
+            "logprobs": null
+          },
+          "type": "ai",
+          "name": null,
+          "id": "lc_run--01a00a13-9147-7a61-a027-612727f8a325-0",
+          "tool_calls": [
+            {
+              "name": "document_search",
+              "args": {
+                "query": "documents over $50,000",
+                "search_type": "amount",
+                "comparison": "over",
+                "amount": 50000
+              },
+              "id": "call_RRzQ5ApJuNFPQeGBYSzWE4ni",
+              "type": "tool_call"
+            }
+          ],
+          "invalid_tool_calls": [],
+          "usage_metadata": {
+            "input_tokens": 756,
+            "output_tokens": 33,
+            "total_tokens": 789,
+            "input_token_details": {
+              "audio": 0,
+              "cache_read": 0
+            },
+            "output_token_details": {
+              "audio": 0,
+              "reasoning": 0
+            }
+          }
+        },
+        {
+          "content": "Found 3 document(s):\n\nDocument 1 (ID: INV-003):\nTitle: Invoice #12347\nType: invoice\nAmount: $214,500.00\nRelevance Score: 1.00\nPreview: \n                Invoice #12347\n                Date: 2024-03-01\n                Client: Global Corp\n\n                Services:\n                - Annual Subscription: $120,000\n                - Premiu...\n--------------------------------------------------\nDocument 2 (ID: CON-001):\nTitle: Service Agreement\nType: contract\nAmount: $180,000.00\nRelevance Score: 1.00\nPreview: \n                SERVICE AGREEMENT\n\n                This Service Agreement is entered into on January 1, 2024, between:\n                - Provider: DocDacity Solutions Inc.\n                - Client: H...\n--------------------------------------------------\nDocument 3 (ID: INV-002):\nTitle: Invoice #12346\nType: invoice\nAmount: $69,300.00\nRelevance Score: 1.00\nPreview: \n                Invoice #12346\n                Date: 2024-02-20\n                Client: TechStart Inc.\n\n                Products:\n                - Enterprise License (Annual): $50,000\n              ...\n--------------------------------------------------\n",
+          "additional_kwargs": {},
+          "response_metadata": {},
+          "type": "tool",
+          "name": "document_search",
+          "id": "d17dc6b1-b1c9-42d1-b430-8f89438f95cc",
+          "tool_call_id": "call_RRzQ5ApJuNFPQeGBYSzWE4ni",
+          "artifact": null,
+          "status": "success"
+        },
+        {
+          "content": "",
+          "additional_kwargs": {
+            "refusal": null
+          },
+          "response_metadata": {
+            "token_usage": {
+              "completion_tokens": 221,
+              "prompt_tokens": 1054,
+              "total_tokens": 1275,
+              "completion_tokens_details": {
+                "accepted_prediction_tokens": 0,
+                "audio_tokens": 0,
+                "reasoning_tokens": 0,
+                "rejected_prediction_tokens": 0,
+                "text_tokens": null
+              },
+              "prompt_tokens_details": {
+                "audio_tokens": 0,
+                "cache_write_tokens": null,
+                "cached_tokens": 0,
+                "image_tokens": null,
+                "text_tokens": null
+              }
+            },
+            "model_provider": "openai",
+            "model_name": "gpt-4o-2024-08-06",
+            "system_fingerprint": "fp_17e3c4f467",
+            "id": "chatcmpl-EDSDjqOIUHve8LCcKUEWaHo0Aw9vG",
+            "service_tier": "default",
+            "finish_reason": "tool_calls",
+            "logprobs": null
+          },
+          "type": "ai",
+          "name": null,
+          "id": "lc_run--01a00a13-95d4-7900-99da-65ed3ce2b99d-0",
+          "tool_calls": [
+            {
+              "name": "AnswerResponse",
+              "args": {
+                "question": "Find documents with amounts over $50,000",
+                "answer": "I found three documents with amounts over $50,000:\n\n1. **Invoice #12347** (ID: INV-003)\n   - Type: Invoice\n   - Amount: $214,500.00\n   - Date: 2024-03-01\n   - Client: Global Corp\n\n2. **Service Agreement** (ID: CON-001)\n   - Type: Contract\n   - Amount: $180,000.00\n   - Date: January 1, 2024\n   - Provider: DocDacity Solutions Inc.\n\n3. **Invoice #12346** (ID: INV-002)\n   - Type: Invoice\n   - Amount: $69,300.00\n   - Date: 2024-02-20\n   - Client: TechStart Inc.",
+                "sources": [
+                  "INV-003",
+                  "CON-001",
+                  "INV-002"
+                ],
+                "confidence": 0.95
+              },
+              "id": "call_8PpDkSVhYflynZ9qVWzCIc6A",
+              "type": "tool_call"
+            }
+          ],
+          "invalid_tool_calls": [],
+          "usage_metadata": {
+            "input_tokens": 1054,
+            "output_tokens": 221,
+            "total_tokens": 1275,
+            "input_token_details": {
+              "audio": 0,
+              "cache_read": 0
+            },
+            "output_token_details": {
+              "audio": 0,
+              "reasoning": 0
+            }
+          }
+        },
+        {
+          "content": "Returning structured response: question='Find documents with amounts over $50,000' answer='I found three documents with amounts over $50,000:\\n\\n1. **Invoice #12347** (ID: INV-003)\\n   - Type: Invoice\\n   - Amount: $214,500.00\\n   - Date: 2024-03-01\\n   - Client: Global Corp\\n\\n2. **Service Agreement** (ID: CON-001)\\n   - Type: Contract\\n   - Amount: $180,000.00\\n   - Date: January 1, 2024\\n   - Provider: DocDacity Solutions Inc.\\n\\n3. **Invoice #12346** (ID: INV-002)\\n   - Type: Invoice\\n   - Amount: $69,300.00\\n   - Date: 2024-02-20\\n   - Client: TechStart Inc.' sources=['INV-003', 'CON-001', 'INV-002'] confidence=0.95 timestamp=datetime.datetime(2026, 8, 16, 6, 17, 34, 505665)",
+          "additional_kwargs": {},
+          "response_metadata": {},
+          "type": "tool",
+          "name": "AnswerResponse",
+          "id": "66e62c8a-bf64-405c-90ab-b7f2e5fe3b8c",
+          "tool_call_id": "call_8PpDkSVhYflynZ9qVWzCIc6A",
+          "artifact": null,
+          "status": "success"
+        },
+        {
+          "content": "\nYou are a skilled document assistant specializing in financial and healthcare documents, with a focus on performing calculations based on document content.\n\nYour approach:\n- Identify the relevant document(s) needed to answer the user's query\n- Retrieve the document(s) using the document reader tool\n- Determine the mathematical expression to calculate based on the user's input\n- Use the calculator tool to perform the calculation\n- Make sure the LLM uses the calculator tool for ALL calculations no matter how simple\n",
+          "additional_kwargs": {},
+          "response_metadata": {},
+          "type": "system",
+          "name": null,
+          "id": "18c1f5fb-0d5b-4c8d-a631-ab3472e24ff6"
+        },
+        {
+          "content": "Calculate the sum of all invoice totals",
+          "additional_kwargs": {},
+          "response_metadata": {},
+          "type": "human",
+          "name": null,
+          "id": "7fbc8fc3-5640-4b2e-866e-e0524a68ff99"
+        },
+        {
+          "content": "",
+          "additional_kwargs": {
+            "refusal": null
+          },
+          "response_metadata": {
+            "token_usage": {
+              "completion_tokens": 50,
+              "prompt_tokens": 1633,
+              "total_tokens": 1683,
+              "completion_tokens_details": {
+                "accepted_prediction_tokens": 0,
+                "audio_tokens": 0,
+                "reasoning_tokens": 0,
+                "rejected_prediction_tokens": 0,
+                "text_tokens": null
+              },
+              "prompt_tokens_details": {
+                "audio_tokens": 0,
+                "cache_write_tokens": null,
+                "cached_tokens": 0,
+                "image_tokens": null,
+                "text_tokens": null
+              }
+            },
+            "model_provider": "openai",
+            "model_name": "gpt-4o-2024-08-06",
+            "system_fingerprint": "fp_2fe17714a7",
+            "id": "chatcmpl-EDSEYYVNWzuz8RBbt5735CR5u0vZA",
+            "service_tier": "default",
+            "finish_reason": "tool_calls",
+            "logprobs": null
+          },
+          "type": "ai",
+          "name": null,
+          "id": "lc_run--01a00a14-5ead-7f83-bae2-66550b14443c-0",
+          "tool_calls": [
+            {
+              "name": "document_reader",
+              "args": {
+                "doc_id": "INV-003"
+              },
+              "id": "call_f4KcISL1QhvrarHsrh090Zxz",
+              "type": "tool_call"
+            },
+            {
+              "name": "document_reader",
+              "args": {
+                "doc_id": "INV-002"
+              },
+              "id": "call_UX8b4OsKi3ddfblGvS1UfX3q",
+              "type": "tool_call"
+            }
+          ],
+          "invalid_tool_calls": [],
+          "usage_metadata": {
+            "input_tokens": 1633,
+            "output_tokens": 50,
+            "total_tokens": 1683,
+            "input_token_details": {
+              "audio": 0,
+              "cache_read": 0
+            },
+            "output_token_details": {
+              "audio": 0,
+              "reasoning": 0
+            }
+          }
+        },
+        {
+          "content": "Document INV-003:\nAmount: $214,500.00\n\n\n                Invoice #12347\n                Date: 2024-03-01\n                Client: Global Corp\n\n                Services:\n                - Annual Subscription: $120,000\n                - Premium Support: $30,000\n                - Custom Development: $45,000\n\n                Subtotal: $195,000\n                Tax (10%): $19,500\n                Total Due: $214,500\n\n                Payment Terms: Net 60 days\n                ",
+          "additional_kwargs": {},
+          "response_metadata": {},
+          "type": "tool",
+          "name": "document_reader",
+          "id": "9b566d3c-25af-406b-8b99-8491758177e4",
+          "tool_call_id": "call_f4KcISL1QhvrarHsrh090Zxz",
+          "artifact": null,
+          "status": "success"
+        },
+        {
+          "content": "Document INV-002:\nAmount: $69,300.00\n\n\n                Invoice #12346\n                Date: 2024-02-20\n                Client: TechStart Inc.\n\n                Products:\n                - Enterprise License (Annual): $50,000\n                - Implementation Services: $15,000\n                - Training Package: $5,000\n\n                Subtotal: $70,000\n                Discount (10%): -$7,000\n                Tax (10%): $6,300\n                Total Due: $69,300\n\n                Payment Terms: Net 45 days\n                ",
+          "additional_kwargs": {},
+          "response_metadata": {},
+          "type": "tool",
+          "name": "document_reader",
+          "id": "477d840e-fe10-4390-9fb6-0a6de3238798",
+          "tool_call_id": "call_UX8b4OsKi3ddfblGvS1UfX3q",
+          "artifact": null,
+          "status": "success"
+        },
+        {
+          "content": "",
+          "additional_kwargs": {
+            "refusal": null
+          },
+          "response_metadata": {
+            "token_usage": {
+              "completion_tokens": 19,
+              "prompt_tokens": 1945,
+              "total_tokens": 1964,
+              "completion_tokens_details": {
+                "accepted_prediction_tokens": 0,
+                "audio_tokens": 0,
+                "reasoning_tokens": 0,
+                "rejected_prediction_tokens": 0,
+                "text_tokens": null
+              },
+              "prompt_tokens_details": {
+                "audio_tokens": 0,
+                "cache_write_tokens": null,
+                "cached_tokens": 1536,
+                "image_tokens": null,
+                "text_tokens": null
+              }
+            },
+            "model_provider": "openai",
+            "model_name": "gpt-4o-2024-08-06",
+            "system_fingerprint": "fp_2fe17714a7",
+            "id": "chatcmpl-EDSEZCKVtOFCdqsgT2o27zVuSddgS",
+            "service_tier": "default",
+            "finish_reason": "tool_calls",
+            "logprobs": null
+          },
+          "type": "ai",
+          "name": null,
+          "id": "lc_run--01a00a14-637f-75c2-bf6c-b58b023f8f04-0",
+          "tool_calls": [
+            {
+              "name": "calculator",
+              "args": {
+                "expression": "214500 + 69300"
+              },
+              "id": "call_evCR2LURzD6fI4X5RUKvaC6r",
+              "type": "tool_call"
+            }
+          ],
+          "invalid_tool_calls": [],
+          "usage_metadata": {
+            "input_tokens": 1945,
+            "output_tokens": 19,
+            "total_tokens": 1964,
+            "input_token_details": {
+              "audio": 0,
+              "cache_read": 1536
+            },
+            "output_token_details": {
+              "audio": 0,
+              "reasoning": 0
+            }
+          }
+        },
+        {
+          "content": "283800",
+          "additional_kwargs": {},
+          "response_metadata": {},
+          "type": "tool",
+          "name": "calculator",
+          "id": "3d9888f7-f1da-4d80-852e-4ec23f64abce",
+          "tool_call_id": "call_evCR2LURzD6fI4X5RUKvaC6r",
+          "artifact": null,
+          "status": "success"
+        },
+        {
+          "content": "",
+          "additional_kwargs": {
+            "refusal": null
+          },
+          "response_metadata": {
+            "token_usage": {
+              "completion_tokens": 54,
+              "prompt_tokens": 1973,
+              "total_tokens": 2027,
+              "completion_tokens_details": {
+                "accepted_prediction_tokens": 0,
+                "audio_tokens": 0,
+                "reasoning_tokens": 0,
+                "rejected_prediction_tokens": 0,
+                "text_tokens": null
+              },
+              "prompt_tokens_details": {
+                "audio_tokens": 0,
+                "cache_write_tokens": null,
+                "cached_tokens": 1792,
+                "image_tokens": null,
+                "text_tokens": null
+              }
+            },
+            "model_provider": "openai",
+            "model_name": "gpt-4o-2024-08-06",
+            "system_fingerprint": "fp_2fe17714a7",
+            "id": "chatcmpl-EDSEaK7fRF6iq5Rga4M5ZgeoqY8BE",
+            "service_tier": "default",
+            "finish_reason": "tool_calls",
+            "logprobs": null
+          },
+          "type": "ai",
+          "name": null,
+          "id": "lc_run--01a00a14-6741-7eb0-ab2c-ae4471aa9cda-0",
+          "tool_calls": [
+            {
+              "name": "AnswerResponse",
+              "args": {
+                "question": "Calculate the sum of all invoice totals",
+                "answer": "The sum of all invoice totals is $283,800.00.",
+                "sources": [
+                  "INV-003",
+                  "INV-002"
+                ],
+                "confidence": 0.95
+              },
+              "id": "call_XdlzVrIsVV7lvUc3Y5qr3V7R",
+              "type": "tool_call"
+            }
+          ],
+          "invalid_tool_calls": [],
+          "usage_metadata": {
+            "input_tokens": 1973,
+            "output_tokens": 54,
+            "total_tokens": 2027,
+            "input_token_details": {
+              "audio": 0,
+              "cache_read": 1792
+            },
+            "output_token_details": {
+              "audio": 0,
+              "reasoning": 0
+            }
+          }
+        },
+        {
+          "content": "Returning structured response: question='Calculate the sum of all invoice totals' answer='The sum of all invoice totals is $283,800.00.' sources=['INV-003', 'INV-002'] confidence=0.95 timestamp=datetime.datetime(2026, 8, 16, 6, 18, 25, 645428)",
+          "additional_kwargs": {},
+          "response_metadata": {},
+          "type": "tool",
+          "name": "AnswerResponse",
+          "id": "c3170c97-98c8-44a3-b7fc-53b01aa5139f",
+          "tool_call_id": "call_XdlzVrIsVV7lvUc3Y5qr3V7R",
+          "artifact": null,
+          "status": "success"
+        },
+        {
+          "content": "You are a helpful document assistant specializing in answering questions about financial and healthcare documents.\n\nYour capabilities:\n- Answer specific questions about document content\n- Cite sources accurately\n- Provide clear, concise answers\n- Use available tools to search and read documents\n\nGuidelines:\n1. Always search for relevant documents before answering\n2. Cite specific document IDs when referencing information\n3. If information is not found, say so clearly\n4. Be precise with numbers and dates\n5. Maintain professional tone\n\n",
+          "additional_kwargs": {},
+          "response_metadata": {},
+          "type": "system",
+          "name": null,
+          "id": "8703df74-c449-4657-953f-a524df1e02c2"
+        },
+        {
+          "content": "What is the amount of INV-001?",
+          "additional_kwargs": {},
+          "response_metadata": {},
+          "type": "human",
+          "name": null,
+          "id": "b8eaaa21-4958-4790-a103-78174c08c446"
+        },
+        {
+          "content": "",
+          "additional_kwargs": {
+            "refusal": null
+          },
+          "response_metadata": {
+            "token_usage": {
+              "completion_tokens": 17,
+              "prompt_tokens": 2223,
+              "total_tokens": 2240,
+              "completion_tokens_details": {
+                "accepted_prediction_tokens": 0,
+                "audio_tokens": 0,
+                "reasoning_tokens": 0,
+                "rejected_prediction_tokens": 0,
+                "text_tokens": null
+              },
+              "prompt_tokens_details": {
+                "audio_tokens": 0,
+                "cache_write_tokens": null,
+                "cached_tokens": 0,
+                "image_tokens": null,
+                "text_tokens": null
+              }
+            },
+            "model_provider": "openai",
+            "model_name": "gpt-4o-2024-08-06",
+            "system_fingerprint": "fp_17e3c4f467",
+            "id": "chatcmpl-EDSFqDeuJS5qsnesl7STAt43gxps5",
+            "service_tier": "default",
+            "finish_reason": "tool_calls",
+            "logprobs": null
+          },
+          "type": "ai",
+          "name": null,
+          "id": "lc_run--01a00a15-95ba-7011-87df-9ba04c1a1af5-0",
+          "tool_calls": [
+            {
+              "name": "document_reader",
+              "args": {
+                "doc_id": "INV-001"
+              },
+              "id": "call_aDvuxmK9Scqt4LurCeOND46d",
+              "type": "tool_call"
+            }
+          ],
+          "invalid_tool_calls": [],
+          "usage_metadata": {
+            "input_tokens": 2223,
+            "output_tokens": 17,
+            "total_tokens": 2240,
+            "input_token_details": {
+              "audio": 0,
+              "cache_read": 0
+            },
+            "output_token_details": {
+              "audio": 0,
+              "reasoning": 0
+            }
+          }
+        },
+        {
+          "content": "Document INV-001:\n\n\n                Invoice #12345\n                Date: 2024-01-15\n                Client: Acme Corporation\n\n                Services Rendered:\n                - Consulting Services: $5,000\n                - Software Development: $12,500\n                - Support & Maintenance: $2,500\n\n                Subtotal: $20,000\n                Tax (10%): $2,000\n\n                Payment Terms: Net 30 days\n                ",
+          "additional_kwargs": {},
+          "response_metadata": {},
+          "type": "tool",
+          "name": "document_reader",
+          "id": "140c68cc-4dd4-49ab-95ab-46a50c0ec23e",
+          "tool_call_id": "call_aDvuxmK9Scqt4LurCeOND46d",
+          "artifact": null,
+          "status": "success"
+        },
+        {
+          "content": "",
+          "additional_kwargs": {
+            "refusal": null
+          },
+          "response_metadata": {
+            "token_usage": {
+              "completion_tokens": 70,
+              "prompt_tokens": 2343,
+              "total_tokens": 2413,
+              "completion_tokens_details": {
+                "accepted_prediction_tokens": 0,
+                "audio_tokens": 0,
+                "reasoning_tokens": 0,
+                "rejected_prediction_tokens": 0,
+                "text_tokens": null
+              },
+              "prompt_tokens_details": {
+                "audio_tokens": 0,
+                "cache_write_tokens": null,
+                "cached_tokens": 2176,
+                "image_tokens": null,
+                "text_tokens": null
+              }
+            },
+            "model_provider": "openai",
+            "model_name": "gpt-4o-2024-08-06",
+            "system_fingerprint": "fp_17e3c4f467",
+            "id": "chatcmpl-EDSFrwv0u9tz4XtSTj3XjakXEDp2c",
+            "service_tier": "default",
+            "finish_reason": "tool_calls",
+            "logprobs": null
+          },
+          "type": "ai",
+          "name": null,
+          "id": "lc_run--01a00a15-9a39-75b3-94ed-3c1608f26753-0",
+          "tool_calls": [
+            {
+              "name": "AnswerResponse",
+              "args": {
+                "question": "What is the amount of INV-001?",
+                "answer": "The amount of INV-001 is $22,000.00, which includes a subtotal of $20,000 and a tax of $2,000.",
+                "sources": [
+                  "INV-001"
+                ],
+                "confidence": 0.95
+              },
+              "id": "call_qiqdc6VivN8w1ZunhVDcohFN",
+              "type": "tool_call"
+            }
+          ],
+          "invalid_tool_calls": [],
+          "usage_metadata": {
+            "input_tokens": 2343,
+            "output_tokens": 70,
+            "total_tokens": 2413,
+            "input_token_details": {
+              "audio": 0,
+              "cache_read": 2176
+            },
+            "output_token_details": {
+              "audio": 0,
+              "reasoning": 0
+            }
+          }
+        },
+        {
+          "content": "Returning structured response: question='What is the amount of INV-001?' answer='The amount of INV-001 is $22,000.00, which includes a subtotal of $20,000 and a tax of $2,000.' sources=['INV-001'] confidence=0.95 timestamp=datetime.datetime(2026, 8, 16, 6, 19, 44, 550729)",
+          "additional_kwargs": {},
+          "response_metadata": {},
+          "type": "tool",
+          "name": "AnswerResponse",
+          "id": "0aee70b9-afd7-4a1b-8d04-4bcfc2fc4e51",
+          "tool_call_id": "call_qiqdc6VivN8w1ZunhVDcohFN",
+          "artifact": null,
+          "status": "success"
+        }
+      ],
+      "intent": {
+        "intent_type": "qa",
+        "confidence": 0.95,
+        "reasoning": "The user is asking for the amount of a specific invoice (INV-001), which is a request for factual information from document content. There is no arithmetic or numeric computation involved."
+      },
+      "next_step": "__end__",
+      "conversation_summary": "The user requested documents with amounts over $50,000, and three documents were found: two invoices (INV-003 and INV-002) and one service agreement (CON-001). The user then asked for the sum of all invoice totals, which was calculated to be $283,800.00. Finally, the user inquired about the amount of INV-001, which was found to be $22,000.00, including a subtotal of $20,000 and a tax of $2,000.",
+      "active_documents": [
+        "INV-003",
+        "CON-001",
+        "INV-002",
+        "INV-001"
+      ],
+      "current_response": {
+        "messages": [
+          {
+            "content": "You are a helpful document assistant specializing in answering questions about financial and healthcare documents.\n\nYour capabilities:\n- Answer specific questions about document content\n- Cite sources accurately\n- Provide clear, concise answers\n- Use available tools to search and read documents\n\nGuidelines:\n1. Always search for relevant documents before answering\n2. Cite specific document IDs when referencing information\n3. If information is not found, say so clearly\n4. Be precise with numbers and dates\n5. Maintain professional tone\n\n",
+            "additional_kwargs": {},
+            "response_metadata": {},
+            "type": "system",
+            "name": null,
+            "id": "8703df74-c449-4657-953f-a524df1e02c2"
+          },
+          {
+            "content": "You are a helpful document assistant specializing in answering questions about financial and healthcare documents.\n\nYour capabilities:\n- Answer specific questions about document content\n- Cite sources accurately\n- Provide clear, concise answers\n- Use available tools to search and read documents\n\nGuidelines:\n1. Always search for relevant documents before answering\n2. Cite specific document IDs when referencing information\n3. If information is not found, say so clearly\n4. Be precise with numbers and dates\n5. Maintain professional tone\n\n",
+            "additional_kwargs": {},
+            "response_metadata": {},
+            "type": "system",
+            "name": null,
+            "id": "422b9f57-c157-4f38-961e-b7da68611532"
+          },
+          {
+            "content": "Find documents with amounts over $50,000",
+            "additional_kwargs": {},
+            "response_metadata": {},
+            "type": "human",
+            "name": null,
+            "id": "ae3694c9-d6ba-4935-aac8-0d501ef7c579"
+          },
+          {
+            "content": "",
+            "additional_kwargs": {
+              "refusal": null
+            },
+            "response_metadata": {
+              "token_usage": {
+                "completion_tokens": 33,
+                "prompt_tokens": 756,
+                "total_tokens": 789,
+                "completion_tokens_details": {
+                  "accepted_prediction_tokens": 0,
+                  "audio_tokens": 0,
+                  "reasoning_tokens": 0,
+                  "rejected_prediction_tokens": 0,
+                  "text_tokens": null
+                },
+                "prompt_tokens_details": {
+                  "audio_tokens": 0,
+                  "cache_write_tokens": null,
+                  "cached_tokens": 0,
+                  "image_tokens": null,
+                  "text_tokens": null
+                }
+              },
+              "model_provider": "openai",
+              "model_name": "gpt-4o-2024-08-06",
+              "system_fingerprint": "fp_17e3c4f467",
+              "id": "chatcmpl-EDSDiD4G0liaIa2vdtcNR7oRg9VPs",
+              "service_tier": "default",
+              "finish_reason": "tool_calls",
+              "logprobs": null
+            },
+            "type": "ai",
+            "name": null,
+            "id": "lc_run--01a00a13-9147-7a61-a027-612727f8a325-0",
+            "tool_calls": [
+              {
+                "name": "document_search",
+                "args": {
+                  "query": "documents over $50,000",
+                  "search_type": "amount",
+                  "comparison": "over",
+                  "amount": 50000
+                },
+                "id": "call_RRzQ5ApJuNFPQeGBYSzWE4ni",
+                "type": "tool_call"
+              }
+            ],
+            "invalid_tool_calls": [],
+            "usage_metadata": {
+              "input_tokens": 756,
+              "output_tokens": 33,
+              "total_tokens": 789,
+              "input_token_details": {
+                "audio": 0,
+                "cache_read": 0
+              },
+              "output_token_details": {
+                "audio": 0,
+                "reasoning": 0
+              }
+            }
+          },
+          {
+            "content": "Found 3 document(s):\n\nDocument 1 (ID: INV-003):\nTitle: Invoice #12347\nType: invoice\nAmount: $214,500.00\nRelevance Score: 1.00\nPreview: \n                Invoice #12347\n                Date: 2024-03-01\n                Client: Global Corp\n\n                Services:\n                - Annual Subscription: $120,000\n                - Premiu...\n--------------------------------------------------\nDocument 2 (ID: CON-001):\nTitle: Service Agreement\nType: contract\nAmount: $180,000.00\nRelevance Score: 1.00\nPreview: \n                SERVICE AGREEMENT\n\n                This Service Agreement is entered into on January 1, 2024, between:\n                - Provider: DocDacity Solutions Inc.\n                - Client: H...\n--------------------------------------------------\nDocument 3 (ID: INV-002):\nTitle: Invoice #12346\nType: invoice\nAmount: $69,300.00\nRelevance Score: 1.00\nPreview: \n                Invoice #12346\n                Date: 2024-02-20\n                Client: TechStart Inc.\n\n                Products:\n                - Enterprise License (Annual): $50,000\n              ...\n--------------------------------------------------\n",
+            "additional_kwargs": {},
+            "response_metadata": {},
+            "type": "tool",
+            "name": "document_search",
+            "id": "d17dc6b1-b1c9-42d1-b430-8f89438f95cc",
+            "tool_call_id": "call_RRzQ5ApJuNFPQeGBYSzWE4ni",
+            "artifact": null,
+            "status": "success"
+          },
+          {
+            "content": "",
+            "additional_kwargs": {
+              "refusal": null
+            },
+            "response_metadata": {
+              "token_usage": {
+                "completion_tokens": 221,
+                "prompt_tokens": 1054,
+                "total_tokens": 1275,
+                "completion_tokens_details": {
+                  "accepted_prediction_tokens": 0,
+                  "audio_tokens": 0,
+                  "reasoning_tokens": 0,
+                  "rejected_prediction_tokens": 0,
+                  "text_tokens": null
+                },
+                "prompt_tokens_details": {
+                  "audio_tokens": 0,
+                  "cache_write_tokens": null,
+                  "cached_tokens": 0,
+                  "image_tokens": null,
+                  "text_tokens": null
+                }
+              },
+              "model_provider": "openai",
+              "model_name": "gpt-4o-2024-08-06",
+              "system_fingerprint": "fp_17e3c4f467",
+              "id": "chatcmpl-EDSDjqOIUHve8LCcKUEWaHo0Aw9vG",
+              "service_tier": "default",
+              "finish_reason": "tool_calls",
+              "logprobs": null
+            },
+            "type": "ai",
+            "name": null,
+            "id": "lc_run--01a00a13-95d4-7900-99da-65ed3ce2b99d-0",
+            "tool_calls": [
+              {
+                "name": "AnswerResponse",
+                "args": {
+                  "question": "Find documents with amounts over $50,000",
+                  "answer": "I found three documents with amounts over $50,000:\n\n1. **Invoice #12347** (ID: INV-003)\n   - Type: Invoice\n   - Amount: $214,500.00\n   - Date: 2024-03-01\n   - Client: Global Corp\n\n2. **Service Agreement** (ID: CON-001)\n   - Type: Contract\n   - Amount: $180,000.00\n   - Date: January 1, 2024\n   - Provider: DocDacity Solutions Inc.\n\n3. **Invoice #12346** (ID: INV-002)\n   - Type: Invoice\n   - Amount: $69,300.00\n   - Date: 2024-02-20\n   - Client: TechStart Inc.",
+                  "sources": [
+                    "INV-003",
+                    "CON-001",
+                    "INV-002"
+                  ],
+                  "confidence": 0.95
+                },
+                "id": "call_8PpDkSVhYflynZ9qVWzCIc6A",
+                "type": "tool_call"
+              }
+            ],
+            "invalid_tool_calls": [],
+            "usage_metadata": {
+              "input_tokens": 1054,
+              "output_tokens": 221,
+              "total_tokens": 1275,
+              "input_token_details": {
+                "audio": 0,
+                "cache_read": 0
+              },
+              "output_token_details": {
+                "audio": 0,
+                "reasoning": 0
+              }
+            }
+          },
+          {
+            "content": "Returning structured response: question='Find documents with amounts over $50,000' answer='I found three documents with amounts over $50,000:\\n\\n1. **Invoice #12347** (ID: INV-003)\\n   - Type: Invoice\\n   - Amount: $214,500.00\\n   - Date: 2024-03-01\\n   - Client: Global Corp\\n\\n2. **Service Agreement** (ID: CON-001)\\n   - Type: Contract\\n   - Amount: $180,000.00\\n   - Date: January 1, 2024\\n   - Provider: DocDacity Solutions Inc.\\n\\n3. **Invoice #12346** (ID: INV-002)\\n   - Type: Invoice\\n   - Amount: $69,300.00\\n   - Date: 2024-02-20\\n   - Client: TechStart Inc.' sources=['INV-003', 'CON-001', 'INV-002'] confidence=0.95 timestamp=datetime.datetime(2026, 8, 16, 6, 17, 34, 505665)",
+            "additional_kwargs": {},
+            "response_metadata": {},
+            "type": "tool",
+            "name": "AnswerResponse",
+            "id": "66e62c8a-bf64-405c-90ab-b7f2e5fe3b8c",
+            "tool_call_id": "call_8PpDkSVhYflynZ9qVWzCIc6A",
+            "artifact": null,
+            "status": "success"
+          },
+          {
+            "content": "\nYou are a skilled document assistant specializing in financial and healthcare documents, with a focus on performing calculations based on document content.\n\nYour approach:\n- Identify the relevant document(s) needed to answer the user's query\n- Retrieve the document(s) using the document reader tool\n- Determine the mathematical expression to calculate based on the user's input\n- Use the calculator tool to perform the calculation\n- Make sure the LLM uses the calculator tool for ALL calculations no matter how simple\n",
+            "additional_kwargs": {},
+            "response_metadata": {},
+            "type": "system",
+            "name": null,
+            "id": "18c1f5fb-0d5b-4c8d-a631-ab3472e24ff6"
+          },
+          {
+            "content": "Calculate the sum of all invoice totals",
+            "additional_kwargs": {},
+            "response_metadata": {},
+            "type": "human",
+            "name": null,
+            "id": "7fbc8fc3-5640-4b2e-866e-e0524a68ff99"
+          },
+          {
+            "content": "",
+            "additional_kwargs": {
+              "refusal": null
+            },
+            "response_metadata": {
+              "token_usage": {
+                "completion_tokens": 50,
+                "prompt_tokens": 1633,
+                "total_tokens": 1683,
+                "completion_tokens_details": {
+                  "accepted_prediction_tokens": 0,
+                  "audio_tokens": 0,
+                  "reasoning_tokens": 0,
+                  "rejected_prediction_tokens": 0,
+                  "text_tokens": null
+                },
+                "prompt_tokens_details": {
+                  "audio_tokens": 0,
+                  "cache_write_tokens": null,
+                  "cached_tokens": 0,
+                  "image_tokens": null,
+                  "text_tokens": null
+                }
+              },
+              "model_provider": "openai",
+              "model_name": "gpt-4o-2024-08-06",
+              "system_fingerprint": "fp_2fe17714a7",
+              "id": "chatcmpl-EDSEYYVNWzuz8RBbt5735CR5u0vZA",
+              "service_tier": "default",
+              "finish_reason": "tool_calls",
+              "logprobs": null
+            },
+            "type": "ai",
+            "name": null,
+            "id": "lc_run--01a00a14-5ead-7f83-bae2-66550b14443c-0",
+            "tool_calls": [
+              {
+                "name": "document_reader",
+                "args": {
+                  "doc_id": "INV-003"
+                },
+                "id": "call_f4KcISL1QhvrarHsrh090Zxz",
+                "type": "tool_call"
+              },
+              {
+                "name": "document_reader",
+                "args": {
+                  "doc_id": "INV-002"
+                },
+                "id": "call_UX8b4OsKi3ddfblGvS1UfX3q",
+                "type": "tool_call"
+              }
+            ],
+            "invalid_tool_calls": [],
+            "usage_metadata": {
+              "input_tokens": 1633,
+              "output_tokens": 50,
+              "total_tokens": 1683,
+              "input_token_details": {
+                "audio": 0,
+                "cache_read": 0
+              },
+              "output_token_details": {
+                "audio": 0,
+                "reasoning": 0
+              }
+            }
+          },
+          {
+            "content": "Document INV-003:\nAmount: $214,500.00\n\n\n                Invoice #12347\n                Date: 2024-03-01\n                Client: Global Corp\n\n                Services:\n                - Annual Subscription: $120,000\n                - Premium Support: $30,000\n                - Custom Development: $45,000\n\n                Subtotal: $195,000\n                Tax (10%): $19,500\n                Total Due: $214,500\n\n                Payment Terms: Net 60 days\n                ",
+            "additional_kwargs": {},
+            "response_metadata": {},
+            "type": "tool",
+            "name": "document_reader",
+            "id": "9b566d3c-25af-406b-8b99-8491758177e4",
+            "tool_call_id": "call_f4KcISL1QhvrarHsrh090Zxz",
+            "artifact": null,
+            "status": "success"
+          },
+          {
+            "content": "Document INV-002:\nAmount: $69,300.00\n\n\n                Invoice #12346\n                Date: 2024-02-20\n                Client: TechStart Inc.\n\n                Products:\n                - Enterprise License (Annual): $50,000\n                - Implementation Services: $15,000\n                - Training Package: $5,000\n\n                Subtotal: $70,000\n                Discount (10%): -$7,000\n                Tax (10%): $6,300\n                Total Due: $69,300\n\n                Payment Terms: Net 45 days\n                ",
+            "additional_kwargs": {},
+            "response_metadata": {},
+            "type": "tool",
+            "name": "document_reader",
+            "id": "477d840e-fe10-4390-9fb6-0a6de3238798",
+            "tool_call_id": "call_UX8b4OsKi3ddfblGvS1UfX3q",
+            "artifact": null,
+            "status": "success"
+          },
+          {
+            "content": "",
+            "additional_kwargs": {
+              "refusal": null
+            },
+            "response_metadata": {
+              "token_usage": {
+                "completion_tokens": 19,
+                "prompt_tokens": 1945,
+                "total_tokens": 1964,
+                "completion_tokens_details": {
+                  "accepted_prediction_tokens": 0,
+                  "audio_tokens": 0,
+                  "reasoning_tokens": 0,
+                  "rejected_prediction_tokens": 0,
+                  "text_tokens": null
+                },
+                "prompt_tokens_details": {
+                  "audio_tokens": 0,
+                  "cache_write_tokens": null,
+                  "cached_tokens": 1536,
+                  "image_tokens": null,
+                  "text_tokens": null
+                }
+              },
+              "model_provider": "openai",
+              "model_name": "gpt-4o-2024-08-06",
+              "system_fingerprint": "fp_2fe17714a7",
+              "id": "chatcmpl-EDSEZCKVtOFCdqsgT2o27zVuSddgS",
+              "service_tier": "default",
+              "finish_reason": "tool_calls",
+              "logprobs": null
+            },
+            "type": "ai",
+            "name": null,
+            "id": "lc_run--01a00a14-637f-75c2-bf6c-b58b023f8f04-0",
+            "tool_calls": [
+              {
+                "name": "calculator",
+                "args": {
+                  "expression": "214500 + 69300"
+                },
+                "id": "call_evCR2LURzD6fI4X5RUKvaC6r",
+                "type": "tool_call"
+              }
+            ],
+            "invalid_tool_calls": [],
+            "usage_metadata": {
+              "input_tokens": 1945,
+              "output_tokens": 19,
+              "total_tokens": 1964,
+              "input_token_details": {
+                "audio": 0,
+                "cache_read": 1536
+              },
+              "output_token_details": {
+                "audio": 0,
+                "reasoning": 0
+              }
+            }
+          },
+          {
+            "content": "283800",
+            "additional_kwargs": {},
+            "response_metadata": {},
+            "type": "tool",
+            "name": "calculator",
+            "id": "3d9888f7-f1da-4d80-852e-4ec23f64abce",
+            "tool_call_id": "call_evCR2LURzD6fI4X5RUKvaC6r",
+            "artifact": null,
+            "status": "success"
+          },
+          {
+            "content": "",
+            "additional_kwargs": {
+              "refusal": null
+            },
+            "response_metadata": {
+              "token_usage": {
+                "completion_tokens": 54,
+                "prompt_tokens": 1973,
+                "total_tokens": 2027,
+                "completion_tokens_details": {
+                  "accepted_prediction_tokens": 0,
+                  "audio_tokens": 0,
+                  "reasoning_tokens": 0,
+                  "rejected_prediction_tokens": 0,
+                  "text_tokens": null
+                },
+                "prompt_tokens_details": {
+                  "audio_tokens": 0,
+                  "cache_write_tokens": null,
+                  "cached_tokens": 1792,
+                  "image_tokens": null,
+                  "text_tokens": null
+                }
+              },
+              "model_provider": "openai",
+              "model_name": "gpt-4o-2024-08-06",
+              "system_fingerprint": "fp_2fe17714a7",
+              "id": "chatcmpl-EDSEaK7fRF6iq5Rga4M5ZgeoqY8BE",
+              "service_tier": "default",
+              "finish_reason": "tool_calls",
+              "logprobs": null
+            },
+            "type": "ai",
+            "name": null,
+            "id": "lc_run--01a00a14-6741-7eb0-ab2c-ae4471aa9cda-0",
+            "tool_calls": [
+              {
+                "name": "AnswerResponse",
+                "args": {
+                  "question": "Calculate the sum of all invoice totals",
+                  "answer": "The sum of all invoice totals is $283,800.00.",
+                  "sources": [
+                    "INV-003",
+                    "INV-002"
+                  ],
+                  "confidence": 0.95
+                },
+                "id": "call_XdlzVrIsVV7lvUc3Y5qr3V7R",
+                "type": "tool_call"
+              }
+            ],
+            "invalid_tool_calls": [],
+            "usage_metadata": {
+              "input_tokens": 1973,
+              "output_tokens": 54,
+              "total_tokens": 2027,
+              "input_token_details": {
+                "audio": 0,
+                "cache_read": 1792
+              },
+              "output_token_details": {
+                "audio": 0,
+                "reasoning": 0
+              }
+            }
+          },
+          {
+            "content": "Returning structured response: question='Calculate the sum of all invoice totals' answer='The sum of all invoice totals is $283,800.00.' sources=['INV-003', 'INV-002'] confidence=0.95 timestamp=datetime.datetime(2026, 8, 16, 6, 18, 25, 645428)",
+            "additional_kwargs": {},
+            "response_metadata": {},
+            "type": "tool",
+            "name": "AnswerResponse",
+            "id": "c3170c97-98c8-44a3-b7fc-53b01aa5139f",
+            "tool_call_id": "call_XdlzVrIsVV7lvUc3Y5qr3V7R",
+            "artifact": null,
+            "status": "success"
+          },
+          {
+            "content": "What is the amount of INV-001?",
+            "additional_kwargs": {},
+            "response_metadata": {},
+            "type": "human",
+            "name": null,
+            "id": "b8eaaa21-4958-4790-a103-78174c08c446"
+          },
+          {
+            "content": "",
+            "additional_kwargs": {
+              "refusal": null
+            },
+            "response_metadata": {
+              "token_usage": {
+                "completion_tokens": 17,
+                "prompt_tokens": 2223,
+                "total_tokens": 2240,
+                "completion_tokens_details": {
+                  "accepted_prediction_tokens": 0,
+                  "audio_tokens": 0,
+                  "reasoning_tokens": 0,
+                  "rejected_prediction_tokens": 0,
+                  "text_tokens": null
+                },
+                "prompt_tokens_details": {
+                  "audio_tokens": 0,
+                  "cache_write_tokens": null,
+                  "cached_tokens": 0,
+                  "image_tokens": null,
+                  "text_tokens": null
+                }
+              },
+              "model_provider": "openai",
+              "model_name": "gpt-4o-2024-08-06",
+              "system_fingerprint": "fp_17e3c4f467",
+              "id": "chatcmpl-EDSFqDeuJS5qsnesl7STAt43gxps5",
+              "service_tier": "default",
+              "finish_reason": "tool_calls",
+              "logprobs": null
+            },
+            "type": "ai",
+            "name": null,
+            "id": "lc_run--01a00a15-95ba-7011-87df-9ba04c1a1af5-0",
+            "tool_calls": [
+              {
+                "name": "document_reader",
+                "args": {
+                  "doc_id": "INV-001"
+                },
+                "id": "call_aDvuxmK9Scqt4LurCeOND46d",
+                "type": "tool_call"
+              }
+            ],
+            "invalid_tool_calls": [],
+            "usage_metadata": {
+              "input_tokens": 2223,
+              "output_tokens": 17,
+              "total_tokens": 2240,
+              "input_token_details": {
+                "audio": 0,
+                "cache_read": 0
+              },
+              "output_token_details": {
+                "audio": 0,
+                "reasoning": 0
+              }
+            }
+          },
+          {
+            "content": "Document INV-001:\n\n\n                Invoice #12345\n                Date: 2024-01-15\n                Client: Acme Corporation\n\n                Services Rendered:\n                - Consulting Services: $5,000\n                - Software Development: $12,500\n                - Support & Maintenance: $2,500\n\n                Subtotal: $20,000\n                Tax (10%): $2,000\n\n                Payment Terms: Net 30 days\n                ",
+            "additional_kwargs": {},
+            "response_metadata": {},
+            "type": "tool",
+            "name": "document_reader",
+            "id": "140c68cc-4dd4-49ab-95ab-46a50c0ec23e",
+            "tool_call_id": "call_aDvuxmK9Scqt4LurCeOND46d",
+            "artifact": null,
+            "status": "success"
+          },
+          {
+            "content": "",
+            "additional_kwargs": {
+              "refusal": null
+            },
+            "response_metadata": {
+              "token_usage": {
+                "completion_tokens": 70,
+                "prompt_tokens": 2343,
+                "total_tokens": 2413,
+                "completion_tokens_details": {
+                  "accepted_prediction_tokens": 0,
+                  "audio_tokens": 0,
+                  "reasoning_tokens": 0,
+                  "rejected_prediction_tokens": 0,
+                  "text_tokens": null
+                },
+                "prompt_tokens_details": {
+                  "audio_tokens": 0,
+                  "cache_write_tokens": null,
+                  "cached_tokens": 2176,
+                  "image_tokens": null,
+                  "text_tokens": null
+                }
+              },
+              "model_provider": "openai",
+              "model_name": "gpt-4o-2024-08-06",
+              "system_fingerprint": "fp_17e3c4f467",
+              "id": "chatcmpl-EDSFrwv0u9tz4XtSTj3XjakXEDp2c",
+              "service_tier": "default",
+              "finish_reason": "tool_calls",
+              "logprobs": null
+            },
+            "type": "ai",
+            "name": null,
+            "id": "lc_run--01a00a15-9a39-75b3-94ed-3c1608f26753-0",
+            "tool_calls": [
+              {
+                "name": "AnswerResponse",
+                "args": {
+                  "question": "What is the amount of INV-001?",
+                  "answer": "The amount of INV-001 is $22,000.00, which includes a subtotal of $20,000 and a tax of $2,000.",
+                  "sources": [
+                    "INV-001"
+                  ],
+                  "confidence": 0.95
+                },
+                "id": "call_qiqdc6VivN8w1ZunhVDcohFN",
+                "type": "tool_call"
+              }
+            ],
+            "invalid_tool_calls": [],
+            "usage_metadata": {
+              "input_tokens": 2343,
+              "output_tokens": 70,
+              "total_tokens": 2413,
+              "input_token_details": {
+                "audio": 0,
+                "cache_read": 2176
+              },
+              "output_token_details": {
+                "audio": 0,
+                "reasoning": 0
+              }
+            }
+          },
+          {
+            "content": "Returning structured response: question='What is the amount of INV-001?' answer='The amount of INV-001 is $22,000.00, which includes a subtotal of $20,000 and a tax of $2,000.' sources=['INV-001'] confidence=0.95 timestamp=datetime.datetime(2026, 8, 16, 6, 19, 44, 550729)",
+            "additional_kwargs": {},
+            "response_metadata": {},
+            "type": "tool",
+            "name": "AnswerResponse",
+            "id": "0aee70b9-afd7-4a1b-8d04-4bcfc2fc4e51",
+            "tool_call_id": "call_qiqdc6VivN8w1ZunhVDcohFN",
+            "artifact": null,
+            "status": "success"
+          }
+        ],
+        "structured_response": {
+          "question": "What is the amount of INV-001?",
+          "answer": "The amount of INV-001 is $22,000.00, which includes a subtotal of $20,000 and a tax of $2,000.",
+          "sources": [
+            "INV-001"
+          ],
+          "confidence": 0.95,
+          "timestamp": "2026-08-16T06:19:44.550729"
+        }
+      },
+      "tools_used": [
+        "document_search",
+        "AnswerResponse",
+        "document_reader",
+        "document_reader",
+        "calculator",
+        "AnswerResponse",
+        "document_reader",
+        "AnswerResponse"
+      ],
+      "session_id": "d9ac99a3-070e-48c0-b3cb-483c8b74597e",
+      "user_id": "demo_user",
+      "actions_taken": [
+        "classify_intent",
+        "qa_agent",
+        "classify_intent",
+        "calculation_agent",
+        "classify_intent",
+        "qa_agent"
+      ]
+    },
+    {
+      "user_input": "Calculate the sum of all invoice totals",
+      "messages": [
+        {
+          "content": "You are a helpful document assistant specializing in answering questions about financial and healthcare documents.\n\nYour capabilities:\n- Answer specific questions about document content\n- Cite sources accurately\n- Provide clear, concise answers\n- Use available tools to search and read documents\n\nGuidelines:\n1. Always search for relevant documents before answering\n2. Cite specific document IDs when referencing information\n3. If information is not found, say so clearly\n4. Be precise with numbers and dates\n5. Maintain professional tone\n\n",
+          "additional_kwargs": {},
+          "response_metadata": {},
+          "type": "system",
+          "name": null,
+          "id": "422b9f57-c157-4f38-961e-b7da68611532"
+        },
+        {
+          "content": "Find documents with amounts over $50,000",
+          "additional_kwargs": {},
+          "response_metadata": {},
+          "type": "human",
+          "name": null,
+          "id": "ae3694c9-d6ba-4935-aac8-0d501ef7c579"
+        },
+        {
+          "content": "",
+          "additional_kwargs": {
+            "refusal": null
+          },
+          "response_metadata": {
+            "token_usage": {
+              "completion_tokens": 33,
+              "prompt_tokens": 756,
+              "total_tokens": 789,
+              "completion_tokens_details": {
+                "accepted_prediction_tokens": 0,
+                "audio_tokens": 0,
+                "reasoning_tokens": 0,
+                "rejected_prediction_tokens": 0,
+                "text_tokens": null
+              },
+              "prompt_tokens_details": {
+                "audio_tokens": 0,
+                "cache_write_tokens": null,
+                "cached_tokens": 0,
+                "image_tokens": null,
+                "text_tokens": null
+              }
+            },
+            "model_provider": "openai",
+            "model_name": "gpt-4o-2024-08-06",
+            "system_fingerprint": "fp_17e3c4f467",
+            "id": "chatcmpl-EDSDiD4G0liaIa2vdtcNR7oRg9VPs",
+            "service_tier": "default",
+            "finish_reason": "tool_calls",
+            "logprobs": null
+          },
+          "type": "ai",
+          "name": null,
+          "id": "lc_run--01a00a13-9147-7a61-a027-612727f8a325-0",
+          "tool_calls": [
+            {
+              "name": "document_search",
+              "args": {
+                "query": "documents over $50,000",
+                "search_type": "amount",
+                "comparison": "over",
+                "amount": 50000
+              },
+              "id": "call_RRzQ5ApJuNFPQeGBYSzWE4ni",
+              "type": "tool_call"
+            }
+          ],
+          "invalid_tool_calls": [],
+          "usage_metadata": {
+            "input_tokens": 756,
+            "output_tokens": 33,
+            "total_tokens": 789,
+            "input_token_details": {
+              "audio": 0,
+              "cache_read": 0
+            },
+            "output_token_details": {
+              "audio": 0,
+              "reasoning": 0
+            }
+          }
+        },
+        {
+          "content": "Found 3 document(s):\n\nDocument 1 (ID: INV-003):\nTitle: Invoice #12347\nType: invoice\nAmount: $214,500.00\nRelevance Score: 1.00\nPreview: \n                Invoice #12347\n                Date: 2024-03-01\n                Client: Global Corp\n\n                Services:\n                - Annual Subscription: $120,000\n                - Premiu...\n--------------------------------------------------\nDocument 2 (ID: CON-001):\nTitle: Service Agreement\nType: contract\nAmount: $180,000.00\nRelevance Score: 1.00\nPreview: \n                SERVICE AGREEMENT\n\n                This Service Agreement is entered into on January 1, 2024, between:\n                - Provider: DocDacity Solutions Inc.\n                - Client: H...\n--------------------------------------------------\nDocument 3 (ID: INV-002):\nTitle: Invoice #12346\nType: invoice\nAmount: $69,300.00\nRelevance Score: 1.00\nPreview: \n                Invoice #12346\n                Date: 2024-02-20\n                Client: TechStart Inc.\n\n                Products:\n                - Enterprise License (Annual): $50,000\n              ...\n--------------------------------------------------\n",
+          "additional_kwargs": {},
+          "response_metadata": {},
+          "type": "tool",
+          "name": "document_search",
+          "id": "d17dc6b1-b1c9-42d1-b430-8f89438f95cc",
+          "tool_call_id": "call_RRzQ5ApJuNFPQeGBYSzWE4ni",
+          "artifact": null,
+          "status": "success"
+        },
+        {
+          "content": "",
+          "additional_kwargs": {
+            "refusal": null
+          },
+          "response_metadata": {
+            "token_usage": {
+              "completion_tokens": 221,
+              "prompt_tokens": 1054,
+              "total_tokens": 1275,
+              "completion_tokens_details": {
+                "accepted_prediction_tokens": 0,
+                "audio_tokens": 0,
+                "reasoning_tokens": 0,
+                "rejected_prediction_tokens": 0,
+                "text_tokens": null
+              },
+              "prompt_tokens_details": {
+                "audio_tokens": 0,
+                "cache_write_tokens": null,
+                "cached_tokens": 0,
+                "image_tokens": null,
+                "text_tokens": null
+              }
+            },
+            "model_provider": "openai",
+            "model_name": "gpt-4o-2024-08-06",
+            "system_fingerprint": "fp_17e3c4f467",
+            "id": "chatcmpl-EDSDjqOIUHve8LCcKUEWaHo0Aw9vG",
+            "service_tier": "default",
+            "finish_reason": "tool_calls",
+            "logprobs": null
+          },
+          "type": "ai",
+          "name": null,
+          "id": "lc_run--01a00a13-95d4-7900-99da-65ed3ce2b99d-0",
+          "tool_calls": [
+            {
+              "name": "AnswerResponse",
+              "args": {
+                "question": "Find documents with amounts over $50,000",
+                "answer": "I found three documents with amounts over $50,000:\n\n1. **Invoice #12347** (ID: INV-003)\n   - Type: Invoice\n   - Amount: $214,500.00\n   - Date: 2024-03-01\n   - Client: Global Corp\n\n2. **Service Agreement** (ID: CON-001)\n   - Type: Contract\n   - Amount: $180,000.00\n   - Date: January 1, 2024\n   - Provider: DocDacity Solutions Inc.\n\n3. **Invoice #12346** (ID: INV-002)\n   - Type: Invoice\n   - Amount: $69,300.00\n   - Date: 2024-02-20\n   - Client: TechStart Inc.",
+                "sources": [
+                  "INV-003",
+                  "CON-001",
+                  "INV-002"
+                ],
+                "confidence": 0.95
+              },
+              "id": "call_8PpDkSVhYflynZ9qVWzCIc6A",
+              "type": "tool_call"
+            }
+          ],
+          "invalid_tool_calls": [],
+          "usage_metadata": {
+            "input_tokens": 1054,
+            "output_tokens": 221,
+            "total_tokens": 1275,
+            "input_token_details": {
+              "audio": 0,
+              "cache_read": 0
+            },
+            "output_token_details": {
+              "audio": 0,
+              "reasoning": 0
+            }
+          }
+        },
+        {
+          "content": "Returning structured response: question='Find documents with amounts over $50,000' answer='I found three documents with amounts over $50,000:\\n\\n1. **Invoice #12347** (ID: INV-003)\\n   - Type: Invoice\\n   - Amount: $214,500.00\\n   - Date: 2024-03-01\\n   - Client: Global Corp\\n\\n2. **Service Agreement** (ID: CON-001)\\n   - Type: Contract\\n   - Amount: $180,000.00\\n   - Date: January 1, 2024\\n   - Provider: DocDacity Solutions Inc.\\n\\n3. **Invoice #12346** (ID: INV-002)\\n   - Type: Invoice\\n   - Amount: $69,300.00\\n   - Date: 2024-02-20\\n   - Client: TechStart Inc.' sources=['INV-003', 'CON-001', 'INV-002'] confidence=0.95 timestamp=datetime.datetime(2026, 8, 16, 6, 17, 34, 505665)",
+          "additional_kwargs": {},
+          "response_metadata": {},
+          "type": "tool",
+          "name": "AnswerResponse",
+          "id": "66e62c8a-bf64-405c-90ab-b7f2e5fe3b8c",
+          "tool_call_id": "call_8PpDkSVhYflynZ9qVWzCIc6A",
+          "artifact": null,
+          "status": "success"
+        },
+        {
+          "content": "\nYou are a skilled document assistant specializing in financial and healthcare documents, with a focus on performing calculations based on document content.\n\nYour approach:\n- Identify the relevant document(s) needed to answer the user's query\n- Retrieve the document(s) using the document reader tool\n- Determine the mathematical expression to calculate based on the user's input\n- Use the calculator tool to perform the calculation\n- Make sure the LLM uses the calculator tool for ALL calculations no matter how simple\n",
+          "additional_kwargs": {},
+          "response_metadata": {},
+          "type": "system",
+          "name": null,
+          "id": "18c1f5fb-0d5b-4c8d-a631-ab3472e24ff6"
+        },
+        {
+          "content": "Calculate the sum of all invoice totals",
+          "additional_kwargs": {},
+          "response_metadata": {},
+          "type": "human",
+          "name": null,
+          "id": "7fbc8fc3-5640-4b2e-866e-e0524a68ff99"
+        },
+        {
+          "content": "",
+          "additional_kwargs": {
+            "refusal": null
+          },
+          "response_metadata": {
+            "token_usage": {
+              "completion_tokens": 50,
+              "prompt_tokens": 1633,
+              "total_tokens": 1683,
+              "completion_tokens_details": {
+                "accepted_prediction_tokens": 0,
+                "audio_tokens": 0,
+                "reasoning_tokens": 0,
+                "rejected_prediction_tokens": 0,
+                "text_tokens": null
+              },
+              "prompt_tokens_details": {
+                "audio_tokens": 0,
+                "cache_write_tokens": null,
+                "cached_tokens": 0,
+                "image_tokens": null,
+                "text_tokens": null
+              }
+            },
+            "model_provider": "openai",
+            "model_name": "gpt-4o-2024-08-06",
+            "system_fingerprint": "fp_2fe17714a7",
+            "id": "chatcmpl-EDSEYYVNWzuz8RBbt5735CR5u0vZA",
+            "service_tier": "default",
+            "finish_reason": "tool_calls",
+            "logprobs": null
+          },
+          "type": "ai",
+          "name": null,
+          "id": "lc_run--01a00a14-5ead-7f83-bae2-66550b14443c-0",
+          "tool_calls": [
+            {
+              "name": "document_reader",
+              "args": {
+                "doc_id": "INV-003"
+              },
+              "id": "call_f4KcISL1QhvrarHsrh090Zxz",
+              "type": "tool_call"
+            },
+            {
+              "name": "document_reader",
+              "args": {
+                "doc_id": "INV-002"
+              },
+              "id": "call_UX8b4OsKi3ddfblGvS1UfX3q",
+              "type": "tool_call"
+            }
+          ],
+          "invalid_tool_calls": [],
+          "usage_metadata": {
+            "input_tokens": 1633,
+            "output_tokens": 50,
+            "total_tokens": 1683,
+            "input_token_details": {
+              "audio": 0,
+              "cache_read": 0
+            },
+            "output_token_details": {
+              "audio": 0,
+              "reasoning": 0
+            }
+          }
+        },
+        {
+          "content": "Document INV-003:\nAmount: $214,500.00\n\n\n                Invoice #12347\n                Date: 2024-03-01\n                Client: Global Corp\n\n                Services:\n                - Annual Subscription: $120,000\n                - Premium Support: $30,000\n                - Custom Development: $45,000\n\n                Subtotal: $195,000\n                Tax (10%): $19,500\n                Total Due: $214,500\n\n                Payment Terms: Net 60 days\n                ",
+          "additional_kwargs": {},
+          "response_metadata": {},
+          "type": "tool",
+          "name": "document_reader",
+          "id": "9b566d3c-25af-406b-8b99-8491758177e4",
+          "tool_call_id": "call_f4KcISL1QhvrarHsrh090Zxz",
+          "artifact": null,
+          "status": "success"
+        },
+        {
+          "content": "Document INV-002:\nAmount: $69,300.00\n\n\n                Invoice #12346\n                Date: 2024-02-20\n                Client: TechStart Inc.\n\n                Products:\n                - Enterprise License (Annual): $50,000\n                - Implementation Services: $15,000\n                - Training Package: $5,000\n\n                Subtotal: $70,000\n                Discount (10%): -$7,000\n                Tax (10%): $6,300\n                Total Due: $69,300\n\n                Payment Terms: Net 45 days\n                ",
+          "additional_kwargs": {},
+          "response_metadata": {},
+          "type": "tool",
+          "name": "document_reader",
+          "id": "477d840e-fe10-4390-9fb6-0a6de3238798",
+          "tool_call_id": "call_UX8b4OsKi3ddfblGvS1UfX3q",
+          "artifact": null,
+          "status": "success"
+        },
+        {
+          "content": "",
+          "additional_kwargs": {
+            "refusal": null
+          },
+          "response_metadata": {
+            "token_usage": {
+              "completion_tokens": 19,
+              "prompt_tokens": 1945,
+              "total_tokens": 1964,
+              "completion_tokens_details": {
+                "accepted_prediction_tokens": 0,
+                "audio_tokens": 0,
+                "reasoning_tokens": 0,
+                "rejected_prediction_tokens": 0,
+                "text_tokens": null
+              },
+              "prompt_tokens_details": {
+                "audio_tokens": 0,
+                "cache_write_tokens": null,
+                "cached_tokens": 1536,
+                "image_tokens": null,
+                "text_tokens": null
+              }
+            },
+            "model_provider": "openai",
+            "model_name": "gpt-4o-2024-08-06",
+            "system_fingerprint": "fp_2fe17714a7",
+            "id": "chatcmpl-EDSEZCKVtOFCdqsgT2o27zVuSddgS",
+            "service_tier": "default",
+            "finish_reason": "tool_calls",
+            "logprobs": null
+          },
+          "type": "ai",
+          "name": null,
+          "id": "lc_run--01a00a14-637f-75c2-bf6c-b58b023f8f04-0",
+          "tool_calls": [
+            {
+              "name": "calculator",
+              "args": {
+                "expression": "214500 + 69300"
+              },
+              "id": "call_evCR2LURzD6fI4X5RUKvaC6r",
+              "type": "tool_call"
+            }
+          ],
+          "invalid_tool_calls": [],
+          "usage_metadata": {
+            "input_tokens": 1945,
+            "output_tokens": 19,
+            "total_tokens": 1964,
+            "input_token_details": {
+              "audio": 0,
+              "cache_read": 1536
+            },
+            "output_token_details": {
+              "audio": 0,
+              "reasoning": 0
+            }
+          }
+        },
+        {
+          "content": "283800",
+          "additional_kwargs": {},
+          "response_metadata": {},
+          "type": "tool",
+          "name": "calculator",
+          "id": "3d9888f7-f1da-4d80-852e-4ec23f64abce",
+          "tool_call_id": "call_evCR2LURzD6fI4X5RUKvaC6r",
+          "artifact": null,
+          "status": "success"
+        },
+        {
+          "content": "",
+          "additional_kwargs": {
+            "refusal": null
+          },
+          "response_metadata": {
+            "token_usage": {
+              "completion_tokens": 54,
+              "prompt_tokens": 1973,
+              "total_tokens": 2027,
+              "completion_tokens_details": {
+                "accepted_prediction_tokens": 0,
+                "audio_tokens": 0,
+                "reasoning_tokens": 0,
+                "rejected_prediction_tokens": 0,
+                "text_tokens": null
+              },
+              "prompt_tokens_details": {
+                "audio_tokens": 0,
+                "cache_write_tokens": null,
+                "cached_tokens": 1792,
+                "image_tokens": null,
+                "text_tokens": null
+              }
+            },
+            "model_provider": "openai",
+            "model_name": "gpt-4o-2024-08-06",
+            "system_fingerprint": "fp_2fe17714a7",
+            "id": "chatcmpl-EDSEaK7fRF6iq5Rga4M5ZgeoqY8BE",
+            "service_tier": "default",
+            "finish_reason": "tool_calls",
+            "logprobs": null
+          },
+          "type": "ai",
+          "name": null,
+          "id": "lc_run--01a00a14-6741-7eb0-ab2c-ae4471aa9cda-0",
+          "tool_calls": [
+            {
+              "name": "AnswerResponse",
+              "args": {
+                "question": "Calculate the sum of all invoice totals",
+                "answer": "The sum of all invoice totals is $283,800.00.",
+                "sources": [
+                  "INV-003",
+                  "INV-002"
+                ],
+                "confidence": 0.95
+              },
+              "id": "call_XdlzVrIsVV7lvUc3Y5qr3V7R",
+              "type": "tool_call"
+            }
+          ],
+          "invalid_tool_calls": [],
+          "usage_metadata": {
+            "input_tokens": 1973,
+            "output_tokens": 54,
+            "total_tokens": 2027,
+            "input_token_details": {
+              "audio": 0,
+              "cache_read": 1792
+            },
+            "output_token_details": {
+              "audio": 0,
+              "reasoning": 0
+            }
+          }
+        },
+        {
+          "content": "Returning structured response: question='Calculate the sum of all invoice totals' answer='The sum of all invoice totals is $283,800.00.' sources=['INV-003', 'INV-002'] confidence=0.95 timestamp=datetime.datetime(2026, 8, 16, 6, 18, 25, 645428)",
+          "additional_kwargs": {},
+          "response_metadata": {},
+          "type": "tool",
+          "name": "AnswerResponse",
+          "id": "c3170c97-98c8-44a3-b7fc-53b01aa5139f",
+          "tool_call_id": "call_XdlzVrIsVV7lvUc3Y5qr3V7R",
+          "artifact": null,
+          "status": "success"
+        },
+        {
+          "content": "You are a helpful document assistant specializing in answering questions about financial and healthcare documents.\n\nYour capabilities:\n- Answer specific questions about document content\n- Cite sources accurately\n- Provide clear, concise answers\n- Use available tools to search and read documents\n\nGuidelines:\n1. Always search for relevant documents before answering\n2. Cite specific document IDs when referencing information\n3. If information is not found, say so clearly\n4. Be precise with numbers and dates\n5. Maintain professional tone\n\n",
+          "additional_kwargs": {},
+          "response_metadata": {},
+          "type": "system",
+          "name": null,
+          "id": "8703df74-c449-4657-953f-a524df1e02c2"
+        },
+        {
+          "content": "What is the amount of INV-001?",
+          "additional_kwargs": {},
+          "response_metadata": {},
+          "type": "human",
+          "name": null,
+          "id": "b8eaaa21-4958-4790-a103-78174c08c446"
+        },
+        {
+          "content": "",
+          "additional_kwargs": {
+            "refusal": null
+          },
+          "response_metadata": {
+            "token_usage": {
+              "completion_tokens": 17,
+              "prompt_tokens": 2223,
+              "total_tokens": 2240,
+              "completion_tokens_details": {
+                "accepted_prediction_tokens": 0,
+                "audio_tokens": 0,
+                "reasoning_tokens": 0,
+                "rejected_prediction_tokens": 0,
+                "text_tokens": null
+              },
+              "prompt_tokens_details": {
+                "audio_tokens": 0,
+                "cache_write_tokens": null,
+                "cached_tokens": 0,
+                "image_tokens": null,
+                "text_tokens": null
+              }
+            },
+            "model_provider": "openai",
+            "model_name": "gpt-4o-2024-08-06",
+            "system_fingerprint": "fp_17e3c4f467",
+            "id": "chatcmpl-EDSFqDeuJS5qsnesl7STAt43gxps5",
+            "service_tier": "default",
+            "finish_reason": "tool_calls",
+            "logprobs": null
+          },
+          "type": "ai",
+          "name": null,
+          "id": "lc_run--01a00a15-95ba-7011-87df-9ba04c1a1af5-0",
+          "tool_calls": [
+            {
+              "name": "document_reader",
+              "args": {
+                "doc_id": "INV-001"
+              },
+              "id": "call_aDvuxmK9Scqt4LurCeOND46d",
+              "type": "tool_call"
+            }
+          ],
+          "invalid_tool_calls": [],
+          "usage_metadata": {
+            "input_tokens": 2223,
+            "output_tokens": 17,
+            "total_tokens": 2240,
+            "input_token_details": {
+              "audio": 0,
+              "cache_read": 0
+            },
+            "output_token_details": {
+              "audio": 0,
+              "reasoning": 0
+            }
+          }
+        },
+        {
+          "content": "Document INV-001:\n\n\n                Invoice #12345\n                Date: 2024-01-15\n                Client: Acme Corporation\n\n                Services Rendered:\n                - Consulting Services: $5,000\n                - Software Development: $12,500\n                - Support & Maintenance: $2,500\n\n                Subtotal: $20,000\n                Tax (10%): $2,000\n\n                Payment Terms: Net 30 days\n                ",
+          "additional_kwargs": {},
+          "response_metadata": {},
+          "type": "tool",
+          "name": "document_reader",
+          "id": "140c68cc-4dd4-49ab-95ab-46a50c0ec23e",
+          "tool_call_id": "call_aDvuxmK9Scqt4LurCeOND46d",
+          "artifact": null,
+          "status": "success"
+        },
+        {
+          "content": "",
+          "additional_kwargs": {
+            "refusal": null
+          },
+          "response_metadata": {
+            "token_usage": {
+              "completion_tokens": 70,
+              "prompt_tokens": 2343,
+              "total_tokens": 2413,
+              "completion_tokens_details": {
+                "accepted_prediction_tokens": 0,
+                "audio_tokens": 0,
+                "reasoning_tokens": 0,
+                "rejected_prediction_tokens": 0,
+                "text_tokens": null
+              },
+              "prompt_tokens_details": {
+                "audio_tokens": 0,
+                "cache_write_tokens": null,
+                "cached_tokens": 2176,
+                "image_tokens": null,
+                "text_tokens": null
+              }
+            },
+            "model_provider": "openai",
+            "model_name": "gpt-4o-2024-08-06",
+            "system_fingerprint": "fp_17e3c4f467",
+            "id": "chatcmpl-EDSFrwv0u9tz4XtSTj3XjakXEDp2c",
+            "service_tier": "default",
+            "finish_reason": "tool_calls",
+            "logprobs": null
+          },
+          "type": "ai",
+          "name": null,
+          "id": "lc_run--01a00a15-9a39-75b3-94ed-3c1608f26753-0",
+          "tool_calls": [
+            {
+              "name": "AnswerResponse",
+              "args": {
+                "question": "What is the amount of INV-001?",
+                "answer": "The amount of INV-001 is $22,000.00, which includes a subtotal of $20,000 and a tax of $2,000.",
+                "sources": [
+                  "INV-001"
+                ],
+                "confidence": 0.95
+              },
+              "id": "call_qiqdc6VivN8w1ZunhVDcohFN",
+              "type": "tool_call"
+            }
+          ],
+          "invalid_tool_calls": [],
+          "usage_metadata": {
+            "input_tokens": 2343,
+            "output_tokens": 70,
+            "total_tokens": 2413,
+            "input_token_details": {
+              "audio": 0,
+              "cache_read": 2176
+            },
+            "output_token_details": {
+              "audio": 0,
+              "reasoning": 0
+            }
+          }
+        },
+        {
+          "content": "Returning structured response: question='What is the amount of INV-001?' answer='The amount of INV-001 is $22,000.00, which includes a subtotal of $20,000 and a tax of $2,000.' sources=['INV-001'] confidence=0.95 timestamp=datetime.datetime(2026, 8, 16, 6, 19, 44, 550729)",
+          "additional_kwargs": {},
+          "response_metadata": {},
+          "type": "tool",
+          "name": "AnswerResponse",
+          "id": "0aee70b9-afd7-4a1b-8d04-4bcfc2fc4e51",
+          "tool_call_id": "call_qiqdc6VivN8w1ZunhVDcohFN",
+          "artifact": null,
+          "status": "success"
+        },
+        {
+          "content": "\nYou are a skilled document assistant specializing in financial and healthcare documents, with a focus on performing calculations based on document content.\n\nYour approach:\n- Identify the relevant document(s) needed to answer the user's query\n- Retrieve the document(s) using the document reader tool\n- Determine the mathematical expression to calculate based on the user's input\n- Use the calculator tool to perform the calculation\n- Make sure the LLM uses the calculator tool for ALL calculations no matter how simple\n",
+          "additional_kwargs": {},
+          "response_metadata": {},
+          "type": "system",
+          "name": null,
+          "id": "5ae9c73a-9108-46cd-afcc-a89c5bff1595"
+        },
+        {
+          "content": "Calculate the sum of all invoice totals",
+          "additional_kwargs": {},
+          "response_metadata": {},
+          "type": "human",
+          "name": null,
+          "id": "0684d0e2-5e82-460b-9139-c1191cce190f"
+        },
+        {
+          "content": "",
+          "additional_kwargs": {
+            "refusal": null
+          },
+          "response_metadata": {
+            "token_usage": {
+              "completion_tokens": 67,
+              "prompt_tokens": 2617,
+              "total_tokens": 2684,
+              "completion_tokens_details": {
+                "accepted_prediction_tokens": 0,
+                "audio_tokens": 0,
+                "reasoning_tokens": 0,
+                "rejected_prediction_tokens": 0,
+                "text_tokens": null
+              },
+              "prompt_tokens_details": {
+                "audio_tokens": 0,
+                "cache_write_tokens": null,
+                "cached_tokens": 0,
+                "image_tokens": null,
+                "text_tokens": null
+              }
+            },
+            "model_provider": "openai",
+            "model_name": "gpt-4o-2024-08-06",
+            "system_fingerprint": "fp_2fe17714a7",
+            "id": "chatcmpl-EDSGRpLHmzIYrnZJRX7vkXyqcLnRx",
+            "service_tier": "default",
+            "finish_reason": "tool_calls",
+            "logprobs": null
+          },
+          "type": "ai",
+          "name": null,
+          "id": "lc_run--01a00a16-280d-7642-a0f4-e691452a583f-0",
+          "tool_calls": [
+            {
+              "name": "document_reader",
+              "args": {
+                "doc_id": "INV-001"
+              },
+              "id": "call_r9qOfMJBTDU4G1ZC7VUGRM78",
+              "type": "tool_call"
+            },
+            {
+              "name": "document_reader",
+              "args": {
+                "doc_id": "INV-002"
+              },
+              "id": "call_cjxJZsODRuOHU0K5ipTHoobi",
+              "type": "tool_call"
+            },
+            {
+              "name": "document_reader",
+              "args": {
+                "doc_id": "INV-003"
+              },
+              "id": "call_da0gsw400MVgURYP60VgxCha",
+              "type": "tool_call"
+            }
+          ],
+          "invalid_tool_calls": [],
+          "usage_metadata": {
+            "input_tokens": 2617,
+            "output_tokens": 67,
+            "total_tokens": 2684,
+            "input_token_details": {
+              "audio": 0,
+              "cache_read": 0
+            },
+            "output_token_details": {
+              "audio": 0,
+              "reasoning": 0
+            }
+          }
+        },
+        {
+          "content": "Document INV-001:\n\n\n                Invoice #12345\n                Date: 2024-01-15\n                Client: Acme Corporation\n\n                Services Rendered:\n                - Consulting Services: $5,000\n                - Software Development: $12,500\n                - Support & Maintenance: $2,500\n\n                Subtotal: $20,000\n                Tax (10%): $2,000\n\n                Payment Terms: Net 30 days\n                ",
+          "additional_kwargs": {},
+          "response_metadata": {},
+          "type": "tool",
+          "name": "document_reader",
+          "id": "8b001204-dc96-4d13-9c51-53cb1b02d554",
+          "tool_call_id": "call_r9qOfMJBTDU4G1ZC7VUGRM78",
+          "artifact": null,
+          "status": "success"
+        },
+        {
+          "content": "Document INV-002:\nAmount: $69,300.00\n\n\n                Invoice #12346\n                Date: 2024-02-20\n                Client: TechStart Inc.\n\n                Products:\n                - Enterprise License (Annual): $50,000\n                - Implementation Services: $15,000\n                - Training Package: $5,000\n\n                Subtotal: $70,000\n                Discount (10%): -$7,000\n                Tax (10%): $6,300\n                Total Due: $69,300\n\n                Payment Terms: Net 45 days\n                ",
+          "additional_kwargs": {},
+          "response_metadata": {},
+          "type": "tool",
+          "name": "document_reader",
+          "id": "ac562e8c-72cd-4c36-8fe7-fd4e2d6578de",
+          "tool_call_id": "call_cjxJZsODRuOHU0K5ipTHoobi",
+          "artifact": null,
+          "status": "success"
+        },
+        {
+          "content": "Document INV-003:\nAmount: $214,500.00\n\n\n                Invoice #12347\n                Date: 2024-03-01\n                Client: Global Corp\n\n                Services:\n                - Annual Subscription: $120,000\n                - Premium Support: $30,000\n                - Custom Development: $45,000\n\n                Subtotal: $195,000\n                Tax (10%): $19,500\n                Total Due: $214,500\n\n                Payment Terms: Net 60 days\n                ",
+          "additional_kwargs": {},
+          "response_metadata": {},
+          "type": "tool",
+          "name": "document_reader",
+          "id": "3c13f921-3dd2-43f4-85d5-276945615c71",
+          "tool_call_id": "call_da0gsw400MVgURYP60VgxCha",
+          "artifact": null,
+          "status": "success"
+        },
+        {
+          "content": "",
+          "additional_kwargs": {
+            "refusal": null
+          },
+          "response_metadata": {
+            "token_usage": {
+              "completion_tokens": 23,
+              "prompt_tokens": 3050,
+              "total_tokens": 3073,
+              "completion_tokens_details": {
+                "accepted_prediction_tokens": 0,
+                "audio_tokens": 0,
+                "reasoning_tokens": 0,
+                "rejected_prediction_tokens": 0,
+                "text_tokens": null
+              },
+              "prompt_tokens_details": {
+                "audio_tokens": 0,
+                "cache_write_tokens": null,
+                "cached_tokens": 2560,
+                "image_tokens": null,
+                "text_tokens": null
+              }
+            },
+            "model_provider": "openai",
+            "model_name": "gpt-4o-2024-08-06",
+            "system_fingerprint": "fp_2fe17714a7",
+            "id": "chatcmpl-EDSGTewtOzyh7MjeQDMlYhTroFNlj",
+            "service_tier": "default",
+            "finish_reason": "tool_calls",
+            "logprobs": null
+          },
+          "type": "ai",
+          "name": null,
+          "id": "lc_run--01a00a16-2dd7-78a2-bd99-faec9ac7647d-0",
+          "tool_calls": [
+            {
+              "name": "calculator",
+              "args": {
+                "expression": "22000 + 69300 + 214500"
+              },
+              "id": "call_WZkNVvOfV6oskBlCSD05UN05",
+              "type": "tool_call"
+            }
+          ],
+          "invalid_tool_calls": [],
+          "usage_metadata": {
+            "input_tokens": 3050,
+            "output_tokens": 23,
+            "total_tokens": 3073,
+            "input_token_details": {
+              "audio": 0,
+              "cache_read": 2560
+            },
+            "output_token_details": {
+              "audio": 0,
+              "reasoning": 0
+            }
+          }
+        },
+        {
+          "content": "305800",
+          "additional_kwargs": {},
+          "response_metadata": {},
+          "type": "tool",
+          "name": "calculator",
+          "id": "ca5bd04b-3b8c-495a-b512-0dbd3187fa9b",
+          "tool_call_id": "call_WZkNVvOfV6oskBlCSD05UN05",
+          "artifact": null,
+          "status": "success"
+        },
+        {
+          "content": "",
+          "additional_kwargs": {
+            "refusal": null
+          },
+          "response_metadata": {
+            "token_usage": {
+              "completion_tokens": 58,
+              "prompt_tokens": 3082,
+              "total_tokens": 3140,
+              "completion_tokens_details": {
+                "accepted_prediction_tokens": 0,
+                "audio_tokens": 0,
+                "reasoning_tokens": 0,
+                "rejected_prediction_tokens": 0,
+                "text_tokens": null
+              },
+              "prompt_tokens_details": {
+                "audio_tokens": 0,
+                "cache_write_tokens": null,
+                "cached_tokens": 2944,
+                "image_tokens": null,
+                "text_tokens": null
+              }
+            },
+            "model_provider": "openai",
+            "model_name": "gpt-4o-2024-08-06",
+            "system_fingerprint": "fp_2fe17714a7",
+            "id": "chatcmpl-EDSGUtFAJkKYYDr5wQX77VFxr6cM8",
+            "service_tier": "default",
+            "finish_reason": "tool_calls",
+            "logprobs": null
+          },
+          "type": "ai",
+          "name": null,
+          "id": "lc_run--01a00a16-31cf-79a0-a7c1-ea3cbc3c3d30-0",
+          "tool_calls": [
+            {
+              "name": "AnswerResponse",
+              "args": {
+                "question": "Calculate the sum of all invoice totals",
+                "answer": "The sum of all invoice totals is $305,800.00.",
+                "sources": [
+                  "INV-001",
+                  "INV-002",
+                  "INV-003"
+                ],
+                "confidence": 0.95
+              },
+              "id": "call_I2kkWcz6QUh864M6G5wdhma2",
+              "type": "tool_call"
+            }
+          ],
+          "invalid_tool_calls": [],
+          "usage_metadata": {
+            "input_tokens": 3082,
+            "output_tokens": 58,
+            "total_tokens": 3140,
+            "input_token_details": {
+              "audio": 0,
+              "cache_read": 2944
+            },
+            "output_token_details": {
+              "audio": 0,
+              "reasoning": 0
+            }
+          }
+        },
+        {
+          "content": "Returning structured response: question='Calculate the sum of all invoice totals' answer='The sum of all invoice totals is $305,800.00.' sources=['INV-001', 'INV-002', 'INV-003'] confidence=0.95 timestamp=datetime.datetime(2026, 8, 16, 6, 20, 23, 119859)",
+          "additional_kwargs": {},
+          "response_metadata": {},
+          "type": "tool",
+          "name": "AnswerResponse",
+          "id": "4cbca219-3aca-44ec-ba63-9b330c2e99ee",
+          "tool_call_id": "call_I2kkWcz6QUh864M6G5wdhma2",
+          "artifact": null,
+          "status": "success"
+        }
+      ],
+      "intent": {
+        "intent_type": "calculation",
+        "confidence": 0.95,
+        "reasoning": "The user explicitly requested to 'calculate the sum of all invoice totals,' which involves arithmetic computation. This aligns with the calculation intent category."
+      },
+      "next_step": "__end__",
+      "conversation_summary": "The user requested documents with amounts over $50,000, and three documents were found: Invoice #12347 (ID: INV-003) for $214,500, a Service Agreement (ID: CON-001) for $180,000, and Invoice #12346 (ID: INV-002) for $69,300. The user then asked for the sum of all invoice totals, which was calculated to be $283,800. Later, the user inquired about the amount of INV-001, which was found to be $22,000. Finally, the user requested the sum of all invoice totals again, including INV-001, resulting in a total of $305,800.",
+      "active_documents": [
+        "INV-001",
+        "INV-002",
+        "INV-003",
+        "CON-001"
+      ],
+      "current_response": {
+        "messages": [
+          {
+            "content": "\nYou are a skilled document assistant specializing in financial and healthcare documents, with a focus on performing calculations based on document content.\n\nYour approach:\n- Identify the relevant document(s) needed to answer the user's query\n- Retrieve the document(s) using the document reader tool\n- Determine the mathematical expression to calculate based on the user's input\n- Use the calculator tool to perform the calculation\n- Make sure the LLM uses the calculator tool for ALL calculations no matter how simple\n",
+            "additional_kwargs": {},
+            "response_metadata": {},
+            "type": "system",
+            "name": null,
+            "id": "5ae9c73a-9108-46cd-afcc-a89c5bff1595"
+          },
+          {
+            "content": "You are a helpful document assistant specializing in answering questions about financial and healthcare documents.\n\nYour capabilities:\n- Answer specific questions about document content\n- Cite sources accurately\n- Provide clear, concise answers\n- Use available tools to search and read documents\n\nGuidelines:\n1. Always search for relevant documents before answering\n2. Cite specific document IDs when referencing information\n3. If information is not found, say so clearly\n4. Be precise with numbers and dates\n5. Maintain professional tone\n\n",
+            "additional_kwargs": {},
+            "response_metadata": {},
+            "type": "system",
+            "name": null,
+            "id": "422b9f57-c157-4f38-961e-b7da68611532"
+          },
+          {
+            "content": "Find documents with amounts over $50,000",
+            "additional_kwargs": {},
+            "response_metadata": {},
+            "type": "human",
+            "name": null,
+            "id": "ae3694c9-d6ba-4935-aac8-0d501ef7c579"
+          },
+          {
+            "content": "",
+            "additional_kwargs": {
+              "refusal": null
+            },
+            "response_metadata": {
+              "token_usage": {
+                "completion_tokens": 33,
+                "prompt_tokens": 756,
+                "total_tokens": 789,
+                "completion_tokens_details": {
+                  "accepted_prediction_tokens": 0,
+                  "audio_tokens": 0,
+                  "reasoning_tokens": 0,
+                  "rejected_prediction_tokens": 0,
+                  "text_tokens": null
+                },
+                "prompt_tokens_details": {
+                  "audio_tokens": 0,
+                  "cache_write_tokens": null,
+                  "cached_tokens": 0,
+                  "image_tokens": null,
+                  "text_tokens": null
+                }
+              },
+              "model_provider": "openai",
+              "model_name": "gpt-4o-2024-08-06",
+              "system_fingerprint": "fp_17e3c4f467",
+              "id": "chatcmpl-EDSDiD4G0liaIa2vdtcNR7oRg9VPs",
+              "service_tier": "default",
+              "finish_reason": "tool_calls",
+              "logprobs": null
+            },
+            "type": "ai",
+            "name": null,
+            "id": "lc_run--01a00a13-9147-7a61-a027-612727f8a325-0",
+            "tool_calls": [
+              {
+                "name": "document_search",
+                "args": {
+                  "query": "documents over $50,000",
+                  "search_type": "amount",
+                  "comparison": "over",
+                  "amount": 50000
+                },
+                "id": "call_RRzQ5ApJuNFPQeGBYSzWE4ni",
+                "type": "tool_call"
+              }
+            ],
+            "invalid_tool_calls": [],
+            "usage_metadata": {
+              "input_tokens": 756,
+              "output_tokens": 33,
+              "total_tokens": 789,
+              "input_token_details": {
+                "audio": 0,
+                "cache_read": 0
+              },
+              "output_token_details": {
+                "audio": 0,
+                "reasoning": 0
+              }
+            }
+          },
+          {
+            "content": "Found 3 document(s):\n\nDocument 1 (ID: INV-003):\nTitle: Invoice #12347\nType: invoice\nAmount: $214,500.00\nRelevance Score: 1.00\nPreview: \n                Invoice #12347\n                Date: 2024-03-01\n                Client: Global Corp\n\n                Services:\n                - Annual Subscription: $120,000\n                - Premiu...\n--------------------------------------------------\nDocument 2 (ID: CON-001):\nTitle: Service Agreement\nType: contract\nAmount: $180,000.00\nRelevance Score: 1.00\nPreview: \n                SERVICE AGREEMENT\n\n                This Service Agreement is entered into on January 1, 2024, between:\n                - Provider: DocDacity Solutions Inc.\n                - Client: H...\n--------------------------------------------------\nDocument 3 (ID: INV-002):\nTitle: Invoice #12346\nType: invoice\nAmount: $69,300.00\nRelevance Score: 1.00\nPreview: \n                Invoice #12346\n                Date: 2024-02-20\n                Client: TechStart Inc.\n\n                Products:\n                - Enterprise License (Annual): $50,000\n              ...\n--------------------------------------------------\n",
+            "additional_kwargs": {},
+            "response_metadata": {},
+            "type": "tool",
+            "name": "document_search",
+            "id": "d17dc6b1-b1c9-42d1-b430-8f89438f95cc",
+            "tool_call_id": "call_RRzQ5ApJuNFPQeGBYSzWE4ni",
+            "artifact": null,
+            "status": "success"
+          },
+          {
+            "content": "",
+            "additional_kwargs": {
+              "refusal": null
+            },
+            "response_metadata": {
+              "token_usage": {
+                "completion_tokens": 221,
+                "prompt_tokens": 1054,
+                "total_tokens": 1275,
+                "completion_tokens_details": {
+                  "accepted_prediction_tokens": 0,
+                  "audio_tokens": 0,
+                  "reasoning_tokens": 0,
+                  "rejected_prediction_tokens": 0,
+                  "text_tokens": null
+                },
+                "prompt_tokens_details": {
+                  "audio_tokens": 0,
+                  "cache_write_tokens": null,
+                  "cached_tokens": 0,
+                  "image_tokens": null,
+                  "text_tokens": null
+                }
+              },
+              "model_provider": "openai",
+              "model_name": "gpt-4o-2024-08-06",
+              "system_fingerprint": "fp_17e3c4f467",
+              "id": "chatcmpl-EDSDjqOIUHve8LCcKUEWaHo0Aw9vG",
+              "service_tier": "default",
+              "finish_reason": "tool_calls",
+              "logprobs": null
+            },
+            "type": "ai",
+            "name": null,
+            "id": "lc_run--01a00a13-95d4-7900-99da-65ed3ce2b99d-0",
+            "tool_calls": [
+              {
+                "name": "AnswerResponse",
+                "args": {
+                  "question": "Find documents with amounts over $50,000",
+                  "answer": "I found three documents with amounts over $50,000:\n\n1. **Invoice #12347** (ID: INV-003)\n   - Type: Invoice\n   - Amount: $214,500.00\n   - Date: 2024-03-01\n   - Client: Global Corp\n\n2. **Service Agreement** (ID: CON-001)\n   - Type: Contract\n   - Amount: $180,000.00\n   - Date: January 1, 2024\n   - Provider: DocDacity Solutions Inc.\n\n3. **Invoice #12346** (ID: INV-002)\n   - Type: Invoice\n   - Amount: $69,300.00\n   - Date: 2024-02-20\n   - Client: TechStart Inc.",
+                  "sources": [
+                    "INV-003",
+                    "CON-001",
+                    "INV-002"
+                  ],
+                  "confidence": 0.95
+                },
+                "id": "call_8PpDkSVhYflynZ9qVWzCIc6A",
+                "type": "tool_call"
+              }
+            ],
+            "invalid_tool_calls": [],
+            "usage_metadata": {
+              "input_tokens": 1054,
+              "output_tokens": 221,
+              "total_tokens": 1275,
+              "input_token_details": {
+                "audio": 0,
+                "cache_read": 0
+              },
+              "output_token_details": {
+                "audio": 0,
+                "reasoning": 0
+              }
+            }
+          },
+          {
+            "content": "Returning structured response: question='Find documents with amounts over $50,000' answer='I found three documents with amounts over $50,000:\\n\\n1. **Invoice #12347** (ID: INV-003)\\n   - Type: Invoice\\n   - Amount: $214,500.00\\n   - Date: 2024-03-01\\n   - Client: Global Corp\\n\\n2. **Service Agreement** (ID: CON-001)\\n   - Type: Contract\\n   - Amount: $180,000.00\\n   - Date: January 1, 2024\\n   - Provider: DocDacity Solutions Inc.\\n\\n3. **Invoice #12346** (ID: INV-002)\\n   - Type: Invoice\\n   - Amount: $69,300.00\\n   - Date: 2024-02-20\\n   - Client: TechStart Inc.' sources=['INV-003', 'CON-001', 'INV-002'] confidence=0.95 timestamp=datetime.datetime(2026, 8, 16, 6, 17, 34, 505665)",
+            "additional_kwargs": {},
+            "response_metadata": {},
+            "type": "tool",
+            "name": "AnswerResponse",
+            "id": "66e62c8a-bf64-405c-90ab-b7f2e5fe3b8c",
+            "tool_call_id": "call_8PpDkSVhYflynZ9qVWzCIc6A",
+            "artifact": null,
+            "status": "success"
+          },
+          {
+            "content": "\nYou are a skilled document assistant specializing in financial and healthcare documents, with a focus on performing calculations based on document content.\n\nYour approach:\n- Identify the relevant document(s) needed to answer the user's query\n- Retrieve the document(s) using the document reader tool\n- Determine the mathematical expression to calculate based on the user's input\n- Use the calculator tool to perform the calculation\n- Make sure the LLM uses the calculator tool for ALL calculations no matter how simple\n",
+            "additional_kwargs": {},
+            "response_metadata": {},
+            "type": "system",
+            "name": null,
+            "id": "18c1f5fb-0d5b-4c8d-a631-ab3472e24ff6"
+          },
+          {
+            "content": "Calculate the sum of all invoice totals",
+            "additional_kwargs": {},
+            "response_metadata": {},
+            "type": "human",
+            "name": null,
+            "id": "7fbc8fc3-5640-4b2e-866e-e0524a68ff99"
+          },
+          {
+            "content": "",
+            "additional_kwargs": {
+              "refusal": null
+            },
+            "response_metadata": {
+              "token_usage": {
+                "completion_tokens": 50,
+                "prompt_tokens": 1633,
+                "total_tokens": 1683,
+                "completion_tokens_details": {
+                  "accepted_prediction_tokens": 0,
+                  "audio_tokens": 0,
+                  "reasoning_tokens": 0,
+                  "rejected_prediction_tokens": 0,
+                  "text_tokens": null
+                },
+                "prompt_tokens_details": {
+                  "audio_tokens": 0,
+                  "cache_write_tokens": null,
+                  "cached_tokens": 0,
+                  "image_tokens": null,
+                  "text_tokens": null
+                }
+              },
+              "model_provider": "openai",
+              "model_name": "gpt-4o-2024-08-06",
+              "system_fingerprint": "fp_2fe17714a7",
+              "id": "chatcmpl-EDSEYYVNWzuz8RBbt5735CR5u0vZA",
+              "service_tier": "default",
+              "finish_reason": "tool_calls",
+              "logprobs": null
+            },
+            "type": "ai",
+            "name": null,
+            "id": "lc_run--01a00a14-5ead-7f83-bae2-66550b14443c-0",
+            "tool_calls": [
+              {
+                "name": "document_reader",
+                "args": {
+                  "doc_id": "INV-003"
+                },
+                "id": "call_f4KcISL1QhvrarHsrh090Zxz",
+                "type": "tool_call"
+              },
+              {
+                "name": "document_reader",
+                "args": {
+                  "doc_id": "INV-002"
+                },
+                "id": "call_UX8b4OsKi3ddfblGvS1UfX3q",
+                "type": "tool_call"
+              }
+            ],
+            "invalid_tool_calls": [],
+            "usage_metadata": {
+              "input_tokens": 1633,
+              "output_tokens": 50,
+              "total_tokens": 1683,
+              "input_token_details": {
+                "audio": 0,
+                "cache_read": 0
+              },
+              "output_token_details": {
+                "audio": 0,
+                "reasoning": 0
+              }
+            }
+          },
+          {
+            "content": "Document INV-003:\nAmount: $214,500.00\n\n\n                Invoice #12347\n                Date: 2024-03-01\n                Client: Global Corp\n\n                Services:\n                - Annual Subscription: $120,000\n                - Premium Support: $30,000\n                - Custom Development: $45,000\n\n                Subtotal: $195,000\n                Tax (10%): $19,500\n                Total Due: $214,500\n\n                Payment Terms: Net 60 days\n                ",
+            "additional_kwargs": {},
+            "response_metadata": {},
+            "type": "tool",
+            "name": "document_reader",
+            "id": "9b566d3c-25af-406b-8b99-8491758177e4",
+            "tool_call_id": "call_f4KcISL1QhvrarHsrh090Zxz",
+            "artifact": null,
+            "status": "success"
+          },
+          {
+            "content": "Document INV-002:\nAmount: $69,300.00\n\n\n                Invoice #12346\n                Date: 2024-02-20\n                Client: TechStart Inc.\n\n                Products:\n                - Enterprise License (Annual): $50,000\n                - Implementation Services: $15,000\n                - Training Package: $5,000\n\n                Subtotal: $70,000\n                Discount (10%): -$7,000\n                Tax (10%): $6,300\n                Total Due: $69,300\n\n                Payment Terms: Net 45 days\n                ",
+            "additional_kwargs": {},
+            "response_metadata": {},
+            "type": "tool",
+            "name": "document_reader",
+            "id": "477d840e-fe10-4390-9fb6-0a6de3238798",
+            "tool_call_id": "call_UX8b4OsKi3ddfblGvS1UfX3q",
+            "artifact": null,
+            "status": "success"
+          },
+          {
+            "content": "",
+            "additional_kwargs": {
+              "refusal": null
+            },
+            "response_metadata": {
+              "token_usage": {
+                "completion_tokens": 19,
+                "prompt_tokens": 1945,
+                "total_tokens": 1964,
+                "completion_tokens_details": {
+                  "accepted_prediction_tokens": 0,
+                  "audio_tokens": 0,
+                  "reasoning_tokens": 0,
+                  "rejected_prediction_tokens": 0,
+                  "text_tokens": null
+                },
+                "prompt_tokens_details": {
+                  "audio_tokens": 0,
+                  "cache_write_tokens": null,
+                  "cached_tokens": 1536,
+                  "image_tokens": null,
+                  "text_tokens": null
+                }
+              },
+              "model_provider": "openai",
+              "model_name": "gpt-4o-2024-08-06",
+              "system_fingerprint": "fp_2fe17714a7",
+              "id": "chatcmpl-EDSEZCKVtOFCdqsgT2o27zVuSddgS",
+              "service_tier": "default",
+              "finish_reason": "tool_calls",
+              "logprobs": null
+            },
+            "type": "ai",
+            "name": null,
+            "id": "lc_run--01a00a14-637f-75c2-bf6c-b58b023f8f04-0",
+            "tool_calls": [
+              {
+                "name": "calculator",
+                "args": {
+                  "expression": "214500 + 69300"
+                },
+                "id": "call_evCR2LURzD6fI4X5RUKvaC6r",
+                "type": "tool_call"
+              }
+            ],
+            "invalid_tool_calls": [],
+            "usage_metadata": {
+              "input_tokens": 1945,
+              "output_tokens": 19,
+              "total_tokens": 1964,
+              "input_token_details": {
+                "audio": 0,
+                "cache_read": 1536
+              },
+              "output_token_details": {
+                "audio": 0,
+                "reasoning": 0
+              }
+            }
+          },
+          {
+            "content": "283800",
+            "additional_kwargs": {},
+            "response_metadata": {},
+            "type": "tool",
+            "name": "calculator",
+            "id": "3d9888f7-f1da-4d80-852e-4ec23f64abce",
+            "tool_call_id": "call_evCR2LURzD6fI4X5RUKvaC6r",
+            "artifact": null,
+            "status": "success"
+          },
+          {
+            "content": "",
+            "additional_kwargs": {
+              "refusal": null
+            },
+            "response_metadata": {
+              "token_usage": {
+                "completion_tokens": 54,
+                "prompt_tokens": 1973,
+                "total_tokens": 2027,
+                "completion_tokens_details": {
+                  "accepted_prediction_tokens": 0,
+                  "audio_tokens": 0,
+                  "reasoning_tokens": 0,
+                  "rejected_prediction_tokens": 0,
+                  "text_tokens": null
+                },
+                "prompt_tokens_details": {
+                  "audio_tokens": 0,
+                  "cache_write_tokens": null,
+                  "cached_tokens": 1792,
+                  "image_tokens": null,
+                  "text_tokens": null
+                }
+              },
+              "model_provider": "openai",
+              "model_name": "gpt-4o-2024-08-06",
+              "system_fingerprint": "fp_2fe17714a7",
+              "id": "chatcmpl-EDSEaK7fRF6iq5Rga4M5ZgeoqY8BE",
+              "service_tier": "default",
+              "finish_reason": "tool_calls",
+              "logprobs": null
+            },
+            "type": "ai",
+            "name": null,
+            "id": "lc_run--01a00a14-6741-7eb0-ab2c-ae4471aa9cda-0",
+            "tool_calls": [
+              {
+                "name": "AnswerResponse",
+                "args": {
+                  "question": "Calculate the sum of all invoice totals",
+                  "answer": "The sum of all invoice totals is $283,800.00.",
+                  "sources": [
+                    "INV-003",
+                    "INV-002"
+                  ],
+                  "confidence": 0.95
+                },
+                "id": "call_XdlzVrIsVV7lvUc3Y5qr3V7R",
+                "type": "tool_call"
+              }
+            ],
+            "invalid_tool_calls": [],
+            "usage_metadata": {
+              "input_tokens": 1973,
+              "output_tokens": 54,
+              "total_tokens": 2027,
+              "input_token_details": {
+                "audio": 0,
+                "cache_read": 1792
+              },
+              "output_token_details": {
+                "audio": 0,
+                "reasoning": 0
+              }
+            }
+          },
+          {
+            "content": "Returning structured response: question='Calculate the sum of all invoice totals' answer='The sum of all invoice totals is $283,800.00.' sources=['INV-003', 'INV-002'] confidence=0.95 timestamp=datetime.datetime(2026, 8, 16, 6, 18, 25, 645428)",
+            "additional_kwargs": {},
+            "response_metadata": {},
+            "type": "tool",
+            "name": "AnswerResponse",
+            "id": "c3170c97-98c8-44a3-b7fc-53b01aa5139f",
+            "tool_call_id": "call_XdlzVrIsVV7lvUc3Y5qr3V7R",
+            "artifact": null,
+            "status": "success"
+          },
+          {
+            "content": "You are a helpful document assistant specializing in answering questions about financial and healthcare documents.\n\nYour capabilities:\n- Answer specific questions about document content\n- Cite sources accurately\n- Provide clear, concise answers\n- Use available tools to search and read documents\n\nGuidelines:\n1. Always search for relevant documents before answering\n2. Cite specific document IDs when referencing information\n3. If information is not found, say so clearly\n4. Be precise with numbers and dates\n5. Maintain professional tone\n\n",
+            "additional_kwargs": {},
+            "response_metadata": {},
+            "type": "system",
+            "name": null,
+            "id": "8703df74-c449-4657-953f-a524df1e02c2"
+          },
+          {
+            "content": "What is the amount of INV-001?",
+            "additional_kwargs": {},
+            "response_metadata": {},
+            "type": "human",
+            "name": null,
+            "id": "b8eaaa21-4958-4790-a103-78174c08c446"
+          },
+          {
+            "content": "",
+            "additional_kwargs": {
+              "refusal": null
+            },
+            "response_metadata": {
+              "token_usage": {
+                "completion_tokens": 17,
+                "prompt_tokens": 2223,
+                "total_tokens": 2240,
+                "completion_tokens_details": {
+                  "accepted_prediction_tokens": 0,
+                  "audio_tokens": 0,
+                  "reasoning_tokens": 0,
+                  "rejected_prediction_tokens": 0,
+                  "text_tokens": null
+                },
+                "prompt_tokens_details": {
+                  "audio_tokens": 0,
+                  "cache_write_tokens": null,
+                  "cached_tokens": 0,
+                  "image_tokens": null,
+                  "text_tokens": null
+                }
+              },
+              "model_provider": "openai",
+              "model_name": "gpt-4o-2024-08-06",
+              "system_fingerprint": "fp_17e3c4f467",
+              "id": "chatcmpl-EDSFqDeuJS5qsnesl7STAt43gxps5",
+              "service_tier": "default",
+              "finish_reason": "tool_calls",
+              "logprobs": null
+            },
+            "type": "ai",
+            "name": null,
+            "id": "lc_run--01a00a15-95ba-7011-87df-9ba04c1a1af5-0",
+            "tool_calls": [
+              {
+                "name": "document_reader",
+                "args": {
+                  "doc_id": "INV-001"
+                },
+                "id": "call_aDvuxmK9Scqt4LurCeOND46d",
+                "type": "tool_call"
+              }
+            ],
+            "invalid_tool_calls": [],
+            "usage_metadata": {
+              "input_tokens": 2223,
+              "output_tokens": 17,
+              "total_tokens": 2240,
+              "input_token_details": {
+                "audio": 0,
+                "cache_read": 0
+              },
+              "output_token_details": {
+                "audio": 0,
+                "reasoning": 0
+              }
+            }
+          },
+          {
+            "content": "Document INV-001:\n\n\n                Invoice #12345\n                Date: 2024-01-15\n                Client: Acme Corporation\n\n                Services Rendered:\n                - Consulting Services: $5,000\n                - Software Development: $12,500\n                - Support & Maintenance: $2,500\n\n                Subtotal: $20,000\n                Tax (10%): $2,000\n\n                Payment Terms: Net 30 days\n                ",
+            "additional_kwargs": {},
+            "response_metadata": {},
+            "type": "tool",
+            "name": "document_reader",
+            "id": "140c68cc-4dd4-49ab-95ab-46a50c0ec23e",
+            "tool_call_id": "call_aDvuxmK9Scqt4LurCeOND46d",
+            "artifact": null,
+            "status": "success"
+          },
+          {
+            "content": "",
+            "additional_kwargs": {
+              "refusal": null
+            },
+            "response_metadata": {
+              "token_usage": {
+                "completion_tokens": 70,
+                "prompt_tokens": 2343,
+                "total_tokens": 2413,
+                "completion_tokens_details": {
+                  "accepted_prediction_tokens": 0,
+                  "audio_tokens": 0,
+                  "reasoning_tokens": 0,
+                  "rejected_prediction_tokens": 0,
+                  "text_tokens": null
+                },
+                "prompt_tokens_details": {
+                  "audio_tokens": 0,
+                  "cache_write_tokens": null,
+                  "cached_tokens": 2176,
+                  "image_tokens": null,
+                  "text_tokens": null
+                }
+              },
+              "model_provider": "openai",
+              "model_name": "gpt-4o-2024-08-06",
+              "system_fingerprint": "fp_17e3c4f467",
+              "id": "chatcmpl-EDSFrwv0u9tz4XtSTj3XjakXEDp2c",
+              "service_tier": "default",
+              "finish_reason": "tool_calls",
+              "logprobs": null
+            },
+            "type": "ai",
+            "name": null,
+            "id": "lc_run--01a00a15-9a39-75b3-94ed-3c1608f26753-0",
+            "tool_calls": [
+              {
+                "name": "AnswerResponse",
+                "args": {
+                  "question": "What is the amount of INV-001?",
+                  "answer": "The amount of INV-001 is $22,000.00, which includes a subtotal of $20,000 and a tax of $2,000.",
+                  "sources": [
+                    "INV-001"
+                  ],
+                  "confidence": 0.95
+                },
+                "id": "call_qiqdc6VivN8w1ZunhVDcohFN",
+                "type": "tool_call"
+              }
+            ],
+            "invalid_tool_calls": [],
+            "usage_metadata": {
+              "input_tokens": 2343,
+              "output_tokens": 70,
+              "total_tokens": 2413,
+              "input_token_details": {
+                "audio": 0,
+                "cache_read": 2176
+              },
+              "output_token_details": {
+                "audio": 0,
+                "reasoning": 0
+              }
+            }
+          },
+          {
+            "content": "Returning structured response: question='What is the amount of INV-001?' answer='The amount of INV-001 is $22,000.00, which includes a subtotal of $20,000 and a tax of $2,000.' sources=['INV-001'] confidence=0.95 timestamp=datetime.datetime(2026, 8, 16, 6, 19, 44, 550729)",
+            "additional_kwargs": {},
+            "response_metadata": {},
+            "type": "tool",
+            "name": "AnswerResponse",
+            "id": "0aee70b9-afd7-4a1b-8d04-4bcfc2fc4e51",
+            "tool_call_id": "call_qiqdc6VivN8w1ZunhVDcohFN",
+            "artifact": null,
+            "status": "success"
+          },
+          {
+            "content": "Calculate the sum of all invoice totals",
+            "additional_kwargs": {},
+            "response_metadata": {},
+            "type": "human",
+            "name": null,
+            "id": "0684d0e2-5e82-460b-9139-c1191cce190f"
+          },
+          {
+            "content": "",
+            "additional_kwargs": {
+              "refusal": null
+            },
+            "response_metadata": {
+              "token_usage": {
+                "completion_tokens": 67,
+                "prompt_tokens": 2617,
+                "total_tokens": 2684,
+                "completion_tokens_details": {
+                  "accepted_prediction_tokens": 0,
+                  "audio_tokens": 0,
+                  "reasoning_tokens": 0,
+                  "rejected_prediction_tokens": 0,
+                  "text_tokens": null
+                },
+                "prompt_tokens_details": {
+                  "audio_tokens": 0,
+                  "cache_write_tokens": null,
+                  "cached_tokens": 0,
+                  "image_tokens": null,
+                  "text_tokens": null
+                }
+              },
+              "model_provider": "openai",
+              "model_name": "gpt-4o-2024-08-06",
+              "system_fingerprint": "fp_2fe17714a7",
+              "id": "chatcmpl-EDSGRpLHmzIYrnZJRX7vkXyqcLnRx",
+              "service_tier": "default",
+              "finish_reason": "tool_calls",
+              "logprobs": null
+            },
+            "type": "ai",
+            "name": null,
+            "id": "lc_run--01a00a16-280d-7642-a0f4-e691452a583f-0",
+            "tool_calls": [
+              {
+                "name": "document_reader",
+                "args": {
+                  "doc_id": "INV-001"
+                },
+                "id": "call_r9qOfMJBTDU4G1ZC7VUGRM78",
+                "type": "tool_call"
+              },
+              {
+                "name": "document_reader",
+                "args": {
+                  "doc_id": "INV-002"
+                },
+                "id": "call_cjxJZsODRuOHU0K5ipTHoobi",
+                "type": "tool_call"
+              },
+              {
+                "name": "document_reader",
+                "args": {
+                  "doc_id": "INV-003"
+                },
+                "id": "call_da0gsw400MVgURYP60VgxCha",
+                "type": "tool_call"
+              }
+            ],
+            "invalid_tool_calls": [],
+            "usage_metadata": {
+              "input_tokens": 2617,
+              "output_tokens": 67,
+              "total_tokens": 2684,
+              "input_token_details": {
+                "audio": 0,
+                "cache_read": 0
+              },
+              "output_token_details": {
+                "audio": 0,
+                "reasoning": 0
+              }
+            }
+          },
+          {
+            "content": "Document INV-001:\n\n\n                Invoice #12345\n                Date: 2024-01-15\n                Client: Acme Corporation\n\n                Services Rendered:\n                - Consulting Services: $5,000\n                - Software Development: $12,500\n                - Support & Maintenance: $2,500\n\n                Subtotal: $20,000\n                Tax (10%): $2,000\n\n                Payment Terms: Net 30 days\n                ",
+            "additional_kwargs": {},
+            "response_metadata": {},
+            "type": "tool",
+            "name": "document_reader",
+            "id": "8b001204-dc96-4d13-9c51-53cb1b02d554",
+            "tool_call_id": "call_r9qOfMJBTDU4G1ZC7VUGRM78",
+            "artifact": null,
+            "status": "success"
+          },
+          {
+            "content": "Document INV-002:\nAmount: $69,300.00\n\n\n                Invoice #12346\n                Date: 2024-02-20\n                Client: TechStart Inc.\n\n                Products:\n                - Enterprise License (Annual): $50,000\n                - Implementation Services: $15,000\n                - Training Package: $5,000\n\n                Subtotal: $70,000\n                Discount (10%): -$7,000\n                Tax (10%): $6,300\n                Total Due: $69,300\n\n                Payment Terms: Net 45 days\n                ",
+            "additional_kwargs": {},
+            "response_metadata": {},
+            "type": "tool",
+            "name": "document_reader",
+            "id": "ac562e8c-72cd-4c36-8fe7-fd4e2d6578de",
+            "tool_call_id": "call_cjxJZsODRuOHU0K5ipTHoobi",
+            "artifact": null,
+            "status": "success"
+          },
+          {
+            "content": "Document INV-003:\nAmount: $214,500.00\n\n\n                Invoice #12347\n                Date: 2024-03-01\n                Client: Global Corp\n\n                Services:\n                - Annual Subscription: $120,000\n                - Premium Support: $30,000\n                - Custom Development: $45,000\n\n                Subtotal: $195,000\n                Tax (10%): $19,500\n                Total Due: $214,500\n\n                Payment Terms: Net 60 days\n                ",
+            "additional_kwargs": {},
+            "response_metadata": {},
+            "type": "tool",
+            "name": "document_reader",
+            "id": "3c13f921-3dd2-43f4-85d5-276945615c71",
+            "tool_call_id": "call_da0gsw400MVgURYP60VgxCha",
+            "artifact": null,
+            "status": "success"
+          },
+          {
+            "content": "",
+            "additional_kwargs": {
+              "refusal": null
+            },
+            "response_metadata": {
+              "token_usage": {
+                "completion_tokens": 23,
+                "prompt_tokens": 3050,
+                "total_tokens": 3073,
+                "completion_tokens_details": {
+                  "accepted_prediction_tokens": 0,
+                  "audio_tokens": 0,
+                  "reasoning_tokens": 0,
+                  "rejected_prediction_tokens": 0,
+                  "text_tokens": null
+                },
+                "prompt_tokens_details": {
+                  "audio_tokens": 0,
+                  "cache_write_tokens": null,
+                  "cached_tokens": 2560,
+                  "image_tokens": null,
+                  "text_tokens": null
+                }
+              },
+              "model_provider": "openai",
+              "model_name": "gpt-4o-2024-08-06",
+              "system_fingerprint": "fp_2fe17714a7",
+              "id": "chatcmpl-EDSGTewtOzyh7MjeQDMlYhTroFNlj",
+              "service_tier": "default",
+              "finish_reason": "tool_calls",
+              "logprobs": null
+            },
+            "type": "ai",
+            "name": null,
+            "id": "lc_run--01a00a16-2dd7-78a2-bd99-faec9ac7647d-0",
+            "tool_calls": [
+              {
+                "name": "calculator",
+                "args": {
+                  "expression": "22000 + 69300 + 214500"
+                },
+                "id": "call_WZkNVvOfV6oskBlCSD05UN05",
+                "type": "tool_call"
+              }
+            ],
+            "invalid_tool_calls": [],
+            "usage_metadata": {
+              "input_tokens": 3050,
+              "output_tokens": 23,
+              "total_tokens": 3073,
+              "input_token_details": {
+                "audio": 0,
+                "cache_read": 2560
+              },
+              "output_token_details": {
+                "audio": 0,
+                "reasoning": 0
+              }
+            }
+          },
+          {
+            "content": "305800",
+            "additional_kwargs": {},
+            "response_metadata": {},
+            "type": "tool",
+            "name": "calculator",
+            "id": "ca5bd04b-3b8c-495a-b512-0dbd3187fa9b",
+            "tool_call_id": "call_WZkNVvOfV6oskBlCSD05UN05",
+            "artifact": null,
+            "status": "success"
+          },
+          {
+            "content": "",
+            "additional_kwargs": {
+              "refusal": null
+            },
+            "response_metadata": {
+              "token_usage": {
+                "completion_tokens": 58,
+                "prompt_tokens": 3082,
+                "total_tokens": 3140,
+                "completion_tokens_details": {
+                  "accepted_prediction_tokens": 0,
+                  "audio_tokens": 0,
+                  "reasoning_tokens": 0,
+                  "rejected_prediction_tokens": 0,
+                  "text_tokens": null
+                },
+                "prompt_tokens_details": {
+                  "audio_tokens": 0,
+                  "cache_write_tokens": null,
+                  "cached_tokens": 2944,
+                  "image_tokens": null,
+                  "text_tokens": null
+                }
+              },
+              "model_provider": "openai",
+              "model_name": "gpt-4o-2024-08-06",
+              "system_fingerprint": "fp_2fe17714a7",
+              "id": "chatcmpl-EDSGUtFAJkKYYDr5wQX77VFxr6cM8",
+              "service_tier": "default",
+              "finish_reason": "tool_calls",
+              "logprobs": null
+            },
+            "type": "ai",
+            "name": null,
+            "id": "lc_run--01a00a16-31cf-79a0-a7c1-ea3cbc3c3d30-0",
+            "tool_calls": [
+              {
+                "name": "AnswerResponse",
+                "args": {
+                  "question": "Calculate the sum of all invoice totals",
+                  "answer": "The sum of all invoice totals is $305,800.00.",
+                  "sources": [
+                    "INV-001",
+                    "INV-002",
+                    "INV-003"
+                  ],
+                  "confidence": 0.95
+                },
+                "id": "call_I2kkWcz6QUh864M6G5wdhma2",
+                "type": "tool_call"
+              }
+            ],
+            "invalid_tool_calls": [],
+            "usage_metadata": {
+              "input_tokens": 3082,
+              "output_tokens": 58,
+              "total_tokens": 3140,
+              "input_token_details": {
+                "audio": 0,
+                "cache_read": 2944
+              },
+              "output_token_details": {
+                "audio": 0,
+                "reasoning": 0
+              }
+            }
+          },
+          {
+            "content": "Returning structured response: question='Calculate the sum of all invoice totals' answer='The sum of all invoice totals is $305,800.00.' sources=['INV-001', 'INV-002', 'INV-003'] confidence=0.95 timestamp=datetime.datetime(2026, 8, 16, 6, 20, 23, 119859)",
+            "additional_kwargs": {},
+            "response_metadata": {},
+            "type": "tool",
+            "name": "AnswerResponse",
+            "id": "4cbca219-3aca-44ec-ba63-9b330c2e99ee",
+            "tool_call_id": "call_I2kkWcz6QUh864M6G5wdhma2",
+            "artifact": null,
+            "status": "success"
+          }
+        ],
+        "structured_response": {
+          "question": "Calculate the sum of all invoice totals",
+          "answer": "The sum of all invoice totals is $305,800.00.",
+          "sources": [
+            "INV-001",
+            "INV-002",
+            "INV-003"
+          ],
+          "confidence": 0.95,
+          "timestamp": "2026-08-16T06:20:23.119859"
+        }
+      },
+      "tools_used": [
+        "document_search",
+        "AnswerResponse",
+        "document_reader",
+        "document_reader",
+        "calculator",
+        "AnswerResponse",
+        "document_reader",
+        "AnswerResponse",
+        "document_reader",
+        "document_reader",
+        "document_reader",
+        "calculator",
+        "AnswerResponse"
+      ],
+      "session_id": "d9ac99a3-070e-48c0-b3cb-483c8b74597e",
+      "user_id": "demo_user",
+      "actions_taken": [
+        "classify_intent",
+        "qa_agent",
+        "classify_intent",
+        "calculation_agent",
+        "classify_intent",
+        "qa_agent",
+        "classify_intent",
+        "calculation_agent"
+      ]
+    }
+  ],
+  "document_context": [
+    "INV-003",
+    "INV-002",
+    "CON-001",
+    "INV-001"
+  ],
+  "created_at": "2026-08-16T06:17:18.150535",
+  "last_updated": "2026-08-16T06:20:25.071843"
+}

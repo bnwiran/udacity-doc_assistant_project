@@ -44,7 +44,7 @@ Examples:
 Output instructions:
 - Return only a JSON object with this exact schema:
     {{
-        "intent": "qa|summarization|calculation|unknown",
+        "intent_type": "qa|summarization|calculation|unknown",
         "confidence": <float between 0.00 and 1.00>,
         "reasoning": "1-2 concise sentences citing key cues from input/history"
     }}

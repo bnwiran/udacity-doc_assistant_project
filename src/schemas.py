@@ -10,7 +10,7 @@ class DocumentChunk(BaseModel):
     doc_id: str = Field(description="Document identifier")
     content: str = Field(description="The actual text content")
     metadata: dict[str, Any] = Field(
-        default_factory=lambda: dict, description="Additional metadata"
+        default_factory=dict, description="Additional metadata"
     )
     relevance_score: float = Field(
         default=0.0, description="Relevance score for retrieval"
@@ -23,10 +23,10 @@ class AnswerResponse(BaseModel):
     question: str = Field(description="The original user question")
     answer: str = Field(description="The generated answer")
     sources: list[str] = Field(
-        default_factory=lambda: list, description="List of source document IDs used"
+        default_factory=list, description="List of source document IDs used"
     )
     confidence: float = Field(
-        min_value=0.0, max_value=1.0, description="Confidence level of the answer"
+        ge=0.0, le=1.0, description="Confidence level of the answer"
     )
     timestamp: datetime = Field(default_factory=datetime.now)
 
@@ -38,8 +38,8 @@ class UserIntent(BaseModel):
         description="The classified intent"
     )
     confidence: float = Field(
-        min_value=0.0,
-        max_value=1.0,
+        ge=0.0,
+        le=1.0,
         description="Confidence level of the intent classification",
     )
     reasoning: str = Field(description="The reasoning behind the intent classification")
@@ -51,10 +51,10 @@ class SummarizationResponse(BaseModel):
     original_length: int = Field(description="Length of original text")
     summary: str = Field(description="The generated summary")
     key_points: list[str] = Field(
-        default_factory=lambda: list, description="List of key points extracted"
+        default_factory=list, description="List of key points extracted"
     )
     document_ids: list[str] = Field(
-        default_factory=lambda: list, description="Documents summarized"
+        default_factory=list, description="Documents summarized"
     )
     timestamp: datetime = Field(default_factory=datetime.now)
 
@@ -74,7 +74,7 @@ class UpdateMemoryResponse(BaseModel):
 
     summary: str = Field(description="Summary of the conversation up to this point")
     document_ids: list[str] = Field(
-        default_factory=lambda: list,
+        default_factory=list,
         description="List of documents ids that are relevant to the users last message",
     )
 
@@ -84,9 +84,9 @@ class SessionState(BaseModel):
 
     session_id: str
     user_id: str
-    conversation_history: list[TypedDict] = Field(default_factory=lambda: list)
+    conversation_history: list[TypedDict] = Field(default_factory=list)
     document_context: list[str] = Field(
-        default_factory=lambda: list, description="Active document IDs"
+        default_factory=list, description="Active document IDs"
     )
     created_at: datetime = Field(default_factory=datetime.now)
     last_updated: datetime = Field(default_factory=datetime.now)

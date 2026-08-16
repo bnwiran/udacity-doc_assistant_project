@@ -1,0 +1,26 @@
+[
+  {
+    "timestamp": "2026-08-16T11:43:28.101785",
+    "tool_name": "document_reader",
+    "input": {
+      "doc_id": "INV-002"
+    },
+    "output": "{'found': True, 'doc_type': 'invoice'}"
+  },
+  {
+    "timestamp": "2026-08-16T11:43:28.102309",
+    "tool_name": "document_reader",
+    "input": {
+      "doc_id": "INV-003"
+    },
+    "output": "{'found': True, 'doc_type': 'invoice'}"
+  },
+  {
+    "timestamp": "2026-08-16T11:43:29.167673",
+    "tool_name": "calculator",
+    "input": {
+      "expression": "69300 + 214500"
+    },
+    "output": "{'result': '283800'}"
+  }
+]

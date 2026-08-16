@@ -113,6 +113,9 @@ class DocumentAssistant:
     def process_message(self, user_input: str) -> dict[str, Any]:
         """Process a user message using the LangGraph workflow."""
 
+        if not self.current_session:
+            raise ValueError("No active session. Call start_session() first.")
+
         config = {
             "configurable": {
                 "thread_id": self.current_session.session_id,
@@ -121,14 +124,11 @@ class DocumentAssistant:
             }
         }
 
-        if not self.current_session:
-            raise ValueError("No active session. Call start_session() first.")
         initial_state: AgentState = {
             "messages": [],
             "user_input": user_input,
             "intent": None,
             "next_step": "classify_intent",
-            "conversation_history": self.current_session.conversation_history,
             "conversation_summary": self._get_conversation_summary(config),
             "active_documents": self.current_session.document_context,
             "current_response": None,
